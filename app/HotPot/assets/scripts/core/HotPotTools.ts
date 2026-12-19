@@ -252,6 +252,13 @@ export abstract class HotPotTools extends HotPotToolActions {
    * 处理通关或失败，并保存本局结果。
    */
   protected endGame(won: boolean): void {
+    if (!this.gameEnded && !this.restoringSave) {
+      this.promotion?.report('match_end', {
+        level: this.levelIndex + 1,
+        result: won ? 'won' : 'lost',
+        cleared: this.clearedTileCount(),
+      });
+    }
     const previousAchievements = this.knownAchievements;
     this.locked = true;
     this.gameEnded = true;

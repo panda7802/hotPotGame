@@ -8,7 +8,7 @@ import {
   settleCooking, skipCookingCooldown,
 } from '../data/CookingProgress';
 import {COOKING_RING_SECONDS, COOKING_TIME_SECONDS, cookingRingCount, CookingRingRound, RingPortion} from '../data/CookingRingRound';
-import {getIngredient, IngredientType} from '../data/GameData';
+import {getIngredient, IngredientType, INGREDIENTS} from '../data/GameData';
 import {getPageTheme} from '../data/PageTheme';
 import {GameSave, regionPath} from '../data/PlayerData';
 import {cookingRecipeAppearance, cookingRecipeFlavor, drawCookingRecipeArt, drawCookingRecipeBatches} from './CookingRecipeView';
@@ -23,6 +23,8 @@ import {
   designOverlay, designScroll, designSurface, designText, DesignPageLayout, DesignRect, fitDesignPage,
 } from './HotPotDesignUi';
 import {HotPotNativeAds} from './HotPotNativeAds';
+import {canCookRecipe, COOKING_TRIAL, orderedCookingRecipes} from './CookingAccess';
+import type {ShareEntry} from './WechatShareService';
 
 const PAGE = 'CookingOverlay';
 const HELP = 'CookingHelpOverlay';
@@ -70,7 +72,7 @@ export abstract class HotPotCooking extends HotPotNativeAds {
   private cooling?: () => void;
   private adPanel?: Node;
   private unlockPending = false;
-  private sharedRecipe?: Recipe;
+  private sharedEntry?: ShareEntry;
   private inBackground = false;
   private recipeDifficulty: Recipe['difficulty'] = 1;
   private hiddenRound?: {scroll: number; served: IngredientType[]};
@@ -85,7 +87,10 @@ export abstract class HotPotCooking extends HotPotNativeAds {
 
   onLoad(): void {
     super.onLoad();
-    this.wechatSharing.listenForRecipes(key => { this.sharedRecipe = findRecipe(key); });
+    this.wechatSharing.listenForEntries(entry => {
+      this.promotion.enter(entry.query, entry.scene);
+      if (entry.page !== 'general') this.sharedEntry = entry;
+    });
   }
 
   onEnable(): void {
@@ -130,7 +135,10 @@ export abstract class HotPotCooking extends HotPotNativeAds {
   protected saveGameCheckpoint(save: GameSave): void {
     const before = this.discovered.length;
     super.saveGameCheckpoint(save);
-    if (before < COOKING_UNLOCK && this.discovered.length >= COOKING_UNLOCK) this.unlockPending = true;
+    if (before < COOKING_UNLOCK && this.discovered.length >= COOKING_UNLOCK) {
+      this.unlockPending = true;
+      this.promotion.report('cooking_unlock');
+    }
   }
 
   protected showHomeCollection(): void {
@@ -138,20 +146,21 @@ export abstract class HotPotCooking extends HotPotNativeAds {
   }
 
   protected openCooking(): void {
-    if (this.discovered.length < COOKING_UNLOCK) this.showHomeCollection();
+    if (this.discovered.length < COOKING_UNLOCK) this.showRecipe(COOKING_TRIAL);
     else this.showRecipeBook();
   }
 
   update(delta: number): void {
-    if ((this.sharedRecipe || this.unlockPending) && this.levelData && this.playerService
+    if ((this.sharedEntry || this.unlockPending) && this.levelData && this.playerService
       && !this.locked && !this.hasPlayerMenu()
       && !this.node.getChildByName('ResultOverlay') && !this.node.getChildByName('RestartConfirmOverlay')) {
-      if (this.sharedRecipe) {
-        const dish = this.sharedRecipe;
-        this.sharedRecipe = undefined;
-        this.showRecipe(dish);
+      if (this.sharedEntry) {
+        const entry = this.sharedEntry;
+        this.sharedEntry = undefined;
+        this.openSharedEntry(entry);
       } else if (this.unlockPending) this.showCookingUnlock();
     }
+    if (this.levelData && !this.locked) this.promotion.ready();
     if (!this.cookingHelp) this.cooling?.();
     const round = this.round, ui = this.roundView;
     if (!round || !ui || !this.cookingVisible(ui) || round.ruined || round.expired) return;
@@ -160,6 +169,21 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     if (round.expired) {
       this.resetCookingDrag();
       this.renderCookingRound();
+    }
+  }
+
+  private openSharedEntry(entry: ShareEntry): void {
+    if (entry.page === 'recipe' || entry.page === 'cooking') {
+      const dish = entry.recipe && findRecipe(entry.recipe);
+      if (dish) this.showRecipe(dish);
+      else this.openCooking();
+    } else if (entry.page === 'collection') {
+      const food = INGREDIENTS.find(item => item.id === entry.ingredient);
+      if (food) {
+        this.showIngredientDetail(food.id, () => this.showHomeCollection());
+      } else this.showHomeCollection();
+    } else if (entry.page === 'achievements') {
+      this.showCollection('achievements');
     }
   }
 
@@ -219,7 +243,7 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     const discovered = this.discovered, progress = this.cooking, theme = getPageTheme();
     const palette = cookingRecipeAppearance();
     const advanced = distinctCookingClears(progress);
-    const rows = RECIPES.filter(dish => dish.difficulty === this.recipeDifficulty);
+    const rows = orderedCookingRecipes(this.recipeDifficulty, discovered, progress);
     if (this.recipeDifficulty === 1) rows.push(practiceRecipe(discovered));
     OVERLAY_DIFFICULTIES.forEach((label, index) => {
       const difficulty = (index + 1) as Recipe['difficulty'];
@@ -252,14 +276,13 @@ export abstract class HotPotCooking extends HotPotNativeAds {
   }
 
   private canCook(dish: Recipe): boolean {
-    const discovered = this.discovered;
-    return discovered.length >= COOKING_UNLOCK && (!dish.advanced || distinctCookingClears(this.cooking) >= 2)
-      && dish.ingredients.every(([id]) => discovered.includes(id));
+    return canCookRecipe(dish, this.discovered, this.cooking);
   }
 
   private showRecipe(dish: Recipe): void {
     const back = () => this.discovered.length >= COOKING_UNLOCK ? this.showRecipeBook() : this.dismissPlayerMenu(PAGE);
-    const panel = this.page(dish.name, back);
+    const trial = dish.id === COOKING_TRIAL.id;
+    const panel = this.page(trial ? dish.name + ' · 试做' : dish.name, back);
     if (!panel) return;
     const theme = getPageTheme(), key = recipeKey(dish);
     const progress = this.cooking, record = progress.dishes[key], known = this.discovered;
@@ -277,13 +300,18 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     designText(rules, `开局 ${COOKING_TIME_SECONDS} 秒  ·  每拆一环 +${COOKING_RING_SECONDS} 秒`,
       [10, 28, 620, 28], 21, palette.accent, true);
     designText(panel, '食材目标', [40, 706, 640, 32], 25, designOnBackground(), true);
-    drawCookingRecipeBatches(panel, batches, known, this.foodIcon.bind(this), id => {
+    const available = trial ? dish.ingredients.map(([id]) => id) : known;
+    drawCookingRecipeBatches(panel, batches, available, this.foodIcon.bind(this), id => {
       this.dismissPlayerMenu(PAGE);
       this.showIngredientDetail(id, () => this.showRecipe(dish));
     });
     if (record) {
       const best = scoreCooking(dish, record.best);
       designText(panel, `个人最佳 ${best.score} 分 · ${best.stars} 星`,
+        [40, 985, 640, 37], 24, designOnBackground(), true);
+    }
+    if (trial) {
+      designText(panel, `正式烹饪解锁进度 ${known.length}/${COOKING_UNLOCK}`,
         [40, 985, 640, 37], 24, designOnBackground(), true);
     }
     this.drawRecipeAction(panel, dish, () => this.showRecipe(dish));
@@ -296,11 +324,18 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     const box: [number, number, number, number] = [258, 1124, 422, 80];
     if (this.suspendedDish(dish)) {
       designButton(panel, 'Button_继续烹饪', '继续烹饪', box, () => this.beginCooking(dish));
+    } else if (dish.id === COOKING_TRIAL.id) {
+      designButton(panel, 'Button_开始试做', '免费试做', box, () => this.beginCooking(dish));
     } else if (discovered.length < COOKING_UNLOCK || dish.ingredients.some(([id]) => !discovered.includes(id))) {
-      designButton(panel, 'Button_去图鉴', '去图鉴', box, () => {
-        this.dismissPlayerMenu(PAGE);
-        this.showCollection('ingredients', {back: refresh, backLabel: '返回餐谱详情'});
-      });
+      if (discovered.length < COOKING_UNLOCK) {
+        designButton(panel, 'Button_先试做一锅', '先试做番茄豆腐汤', box,
+          () => this.showRecipe(COOKING_TRIAL));
+      } else {
+        designButton(panel, 'Button_去图鉴', '去图鉴', box, () => {
+          this.dismissPlayerMenu(PAGE);
+          this.showCollection('ingredients', {back: refresh, backLabel: '返回餐谱详情'});
+        });
+      }
     } else if (!this.canCook(dish)) {
       designButton(panel, 'Button_进阶未解锁', '两道不同的菜达到 3 星后解锁', box, () => {}, true, true);
     } else if (!dish.practice && cookingCooldown(this.cooking, key)) {
@@ -334,7 +369,9 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     if (!attempt || !cookingCooldown(initial, key)) { this.beginCooking(dish); return; }
     const owner = this.playerService?.playerId;
     this.adPanel = panel;
+    this.promotion.report('ad_request', {placement: 'cooking_retry'});
     const result = await this.rewardedVideo.show();
+    this.promotion.report('ad_result', {placement: 'cooking_retry', result});
     if (this.adPanel === panel) this.adPanel = undefined;
     const currentPage = this.node.getChildByName(PAGE)?.getChildByName('PlayerPanel');
     if (currentPage !== panel || this.playerService?.playerId !== owner) return;
@@ -368,6 +405,10 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     this.roundPlayer = this.playerService?.playerId;
     this.hiddenRound = undefined;
     this.recipeDifficulty = dish.difficulty;
+    this.promotion.report(dish.id === COOKING_TRIAL.id
+      ? 'first_recipe_trial_start' : 'recipe_start', {
+      recipe: recipeKey(dish), practice: !!dish.practice,
+    });
     this.drawCookingRound();
   }
 
@@ -383,7 +424,8 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     const back = () => { this.dismissPlayerMenu(PAGE); this.showRecipe(round.dish); };
     this.ringDrag = undefined;
     this.roundView = undefined;
-    const panel = this.page(round.dish.name, back);
+    const trial = round.dish.id === COOKING_TRIAL.id;
+    const panel = this.page(trial ? round.dish.name + ' · 试做' : round.dish.name, back);
     if (!panel) return;
     const body = panel.getChildByName('DesignBody')!;
     const w = Math.floor(640 / round.batch.length);
@@ -636,6 +678,7 @@ export abstract class HotPotCooking extends HotPotNativeAds {
       drag.angle = angle;
       if (previous === undefined) return;
       const delta = ((angle - previous + 540) % 360) - 180;
+      if (delta) this.promotion.action('cooking');
       const before = round.timeLeft;
       const drop = round.rotate(drag.index, delta);
       if (drop) {
@@ -655,6 +698,7 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     const release = (event: EventTouch) => {
       if (event.getID() !== this.ringDrag?.id) return;
       this.resetCookingDrag();
+      if (round.dish.id === COOKING_TRIAL.id) ui.notice = undefined;
       this.renderCookingRound();
     };
     ui.touchArea.on(Node.EventType.TOUCH_MOVE, gestureMove);
@@ -742,8 +786,17 @@ export abstract class HotPotCooking extends HotPotNativeAds {
       this.setCookingText(ui.counts[i], `${count}/${target}${count === target ? ' ✓' : ''}`);
     });
     this.renderCookingClock(round, ui);
-    const status = round.expired ? '烹饪时间用完'
-      : ui.notice ?? (round.batchReady && !ui.pending ? '本批食材已齐' : '任意转环，解扣后对准金扣下料');
+    let instruction = '任意转环，解扣后对准金扣下料';
+    if (round.dish.id === COOKING_TRIAL.id) {
+      const readyToServe = round.rings.some((ring, index) =>
+        ring.food && !ring.released && !round.locked(index));
+      instruction = readyToServe ? '转动带食材的圆环，对准金扣下料'
+        : '转动圆环，让缺口对准连接处的锁扣';
+    }
+    if (round.batchReady && !ui.pending) {
+      instruction = round.lastBatch ? '食材已齐，可以出锅' : '本批食材已齐，可以下一批';
+    }
+    const status = round.expired ? '烹饪时间用完' : ui.notice ?? instruction;
     this.setCookingText(ui.status, status);
     const caption = round.lastBatch ? '出锅' : '下一批';
     this.setCookingButton(ui.action, caption, round.ruined || round.expired || ui.pending > 0
@@ -792,11 +845,19 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     designSurface(badge, theme.light, 38, theme.edge, false);
     paintCookingHourglass(designNode(badge, 'HourglassArtwork', [6, 6, 64, 64]));
     designText(card, '烹饪时间用完', [24, 34, 564, 62], 37, theme.ink, true);
-    const detail = designText(card, `看完视频，恢复 ${COOKING_TIME_SECONDS} 秒`, [28, 104, 556, 64], 29, theme.ink, true);
+    const trial = round.dish.id === COOKING_TRIAL.id;
+    const detail = designText(card, trial ? '继续试做，练习转环下料'
+      : `看完视频，恢复 ${COOKING_TIME_SECONDS} 秒`, [28, 104, 556, 64], 29, theme.ink, true);
     designText(card, '保留当前盘面', [28, 170, 556, 42], 24, theme.accent, true);
-    const caption = this.adsDisabled ? '继续烹饪' : '看视频续时';
+    const caption = trial ? '继续试做' : this.adsDisabled ? '继续烹饪' : '看视频续时';
     const button = designButton(card, 'Button_烹饪视频续时', caption, [34, 226, 544, 70], () => {
-      void this.resumeCookingTimer(round, overlay, detail, button, caption);
+      if (trial) {
+        if (this.round !== round || this.cookingModal !== overlay) return;
+        if (round.resumeAfterVideo()) {
+          this.closeCookingModal();
+          this.renderCookingRound();
+        }
+      } else void this.resumeCookingTimer(round, overlay, detail, button, caption);
     });
     designButton(card, 'Button_结束烹饪', '结束烹饪', [34, 316, 544, 64], () => {
       if (!this.adPanel) this.endCooking();
@@ -809,7 +870,9 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     const player = this.playerService?.playerId;
     this.adPanel = overlay;
     this.setCookingButton(button, '正在打开视频…', true);
+    this.promotion.report('ad_request', {placement: 'cooking_time'});
     const result = await this.rewardedVideo.show(COOKING_TIME_AD_UNIT);
+    this.promotion.report('ad_result', {placement: 'cooking_time', result});
     if (this.adPanel === overlay) this.adPanel = undefined;
     if (this.round !== round || this.cookingModal !== overlay || this.playerService?.playerId !== player) return;
     if ((result === 'completed' || result === 'skipped') && round.resumeAfterVideo()) {
@@ -890,10 +953,11 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     this.dismissPlayerMenu(PAGE);
     this.round = undefined;
     this.hiddenRound = undefined;
-    this.showRecipeBook();
+    if (this.discovered.length >= COOKING_UNLOCK) this.showRecipeBook();
   }
 
   private finishCooking(round: CookingRingRound): void {
+    if (this.round !== round || this.roundPlayer !== this.playerService?.playerId) return;
     if (!round.dish.practice) {
       const progress = this.cooking, source = this.getCookingSource();
       const next = settleCooking(progress, round.dish, round.portions, source,
@@ -904,6 +968,12 @@ export abstract class HotPotCooking extends HotPotNativeAds {
         return;
       }
     }
+    const result = round.result;
+    this.promotion.report(round.dish.id === COOKING_TRIAL.id
+      ? 'first_recipe_trial_end' : 'recipe_result', {
+      recipe: recipeKey(round.dish), practice: !!round.dish.practice,
+      stars: result.stars, score: result.score,
+    });
     this.round = undefined;
     this.roundView = undefined;
     this.hiddenRound = undefined;
@@ -923,8 +993,12 @@ export abstract class HotPotCooking extends HotPotNativeAds {
 
   private showCookingResult(round: CookingRingRound): void {
     const dish = round.dish, theme = getPageTheme();
-    const back = () => this.showRecipeBook();
-    const panel = this.page('出锅啦', back);
+    const trial = dish.id === COOKING_TRIAL.id;
+    const back = () => {
+      if (trial) this.dismissPlayerMenu(PAGE);
+      else this.showRecipeBook();
+    };
+    const panel = this.page(trial ? '试做出锅啦' : '出锅啦', back);
     if (!panel) return;
     const result = scoreCooking(dish, round.portions);
     this.dishArt(panel, dish, [160, 282, 400, 248]);
@@ -937,9 +1011,23 @@ export abstract class HotPotCooking extends HotPotNativeAds {
     if (!dish.practice) {
       designButton(panel, 'Button_好友点单', '请好友也做一盘', [40, 1038, 234, 58],
         () => this.shareGame(`锅里捞啥｜我做了${result.stars}星${dish.name}，你也来试一盘！`, recipeKey(dish)), true);
+      const next = orderedCookingRecipes(1, this.discovered, this.cooking).find(candidate =>
+        candidate.id !== dish.id && this.canCook(candidate)
+        && !cookingCooldown(this.cooking, recipeKey(candidate)));
+      if (next) {
+        designButton(panel, 'Button_下一道菜', '做' + next.name, [292, 1038, 388, 58],
+          () => this.showRecipe(next), true);
+      }
     }
-    this.drawRecipeAction(panel, dish, () => this.showCookingResult(round), !dish.practice);
-    designButton(panel, 'Button_返回菜谱', '返回菜谱', [40, 1124, 202, 80], back, true);
+    if (trial) {
+      const nextStep = designNode(panel, 'CookingTrialNextStep', [40, 1038, 640, 60]);
+      designSurface(nextStep, theme.card);
+      designText(nextStep, '收集 10 种食材，解锁正式烹饪', [12, 0, 616, 60],
+        26, theme.ink, true);
+      designButton(panel, 'Button_再练一锅', '再练一锅', [258, 1124, 422, 80],
+        () => this.beginCooking(COOKING_TRIAL));
+    } else this.drawRecipeAction(panel, dish, () => this.showCookingResult(round), !dish.practice);
+    designButton(panel, 'Button_返回菜谱', trial ? '去捞食材' : '返回菜谱', [40, 1124, 202, 80], back, true);
   }
 
   protected showCookingRanking(scope: number): void {

@@ -28,6 +28,8 @@ import {WechatGameRecommendationService} from './WechatGameRecommendationService
 import {WechatRewardedVideoService} from './WechatRewardedVideoService';
 import {adsDisabled, disableAdsForSession} from './AdSession';
 import {GAME_CLUB_OPENLINK} from '../data/GameClubConfig';
+import {PromotionService} from './PromotionService';
+import {CLIENT_BUILD} from './HotPotTileSkin';
 
 import {
   achievementEntries,
@@ -44,8 +46,11 @@ const PLAYER_UPLOAD_INTERVAL = 30;
  */
 export abstract class HotPotState extends HotPotFields {
   protected referenceLayout=false;
+  protected readonly promotion = new PromotionService(sys?.localStorage, CLIENT_BUILD);
   protected readonly wechatSharing = new WechatShareService(undefined, () => ({
     page: this.getSharePage(), style: getPageTheme().id,
+  }), entry => this.promotion.report('share_panel_open', {
+    entry, page: this.getSharePage(),
   }));
   private readonly wechatGameClub = new WechatGameClubService();
   private readonly wechatGameRecommendation = new WechatGameRecommendationService();
@@ -120,8 +125,8 @@ export abstract class HotPotState extends HotPotFields {
     }
   }
 
-  protected shareGame(title?: string, recipe?: string): void {
-    const result = this.wechatSharing.share(title, recipe);
+  protected shareGame(title?: string, recipe?: string, ingredient?: string): void {
+    const result = this.wechatSharing.share(title, recipe, ingredient);
     if (result === 'unsupported') {
       this.showToast('请在微信小游戏中使用“分享给好友”', '#A24A3C');
     } else if (result === 'failed') {

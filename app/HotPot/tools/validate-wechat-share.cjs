@@ -82,7 +82,7 @@ for (const style of [1, 4, 8, 9]) {
     const expected = page === 'general' ? 'share-card.jpg' : `share-covers/${page}-${style}.jpg`;
     assert.equal(friendMenu().imageUrl, expected);
     assert.equal(timelineMenu().imageUrl, expected);
-    assert.equal(timelineMenu().query, 'source=share&entry=timeline');
+    assert.equal(timelineMenu().query, 'source=share&entry=timeline&page=' + page);
     assert.equal(themed.share(), 'opened');
     assert.equal(messages.at(-1).imageUrl, expected);
     const cover = fs.readFileSync(path.join(__dirname, '../build-templates/wechatgame', expected));
@@ -92,5 +92,48 @@ for (const style of [1, 4, 8, 9]) {
 view = {page: 'recipe', style: 8};
 assert.equal(themed.share('试做番茄豆腐汤', 'tomato-tofu@1'), 'opened');
 assert.equal(messages.at(-1).imageUrl, 'share-covers/recipe-8.jpg');
-assert.equal(messages.at(-1).query, 'source=share&entry=button&recipe=tomato-tofu%401');
+assert.equal(messages.at(-1).query, 'source=share&entry=button&page=recipe&recipe=tomato-tofu%401');
+
+assert.equal(themed.share('我发现了蓝龙虾', undefined, 'bluelobster'), 'opened');
+assert.equal(new URLSearchParams(messages.at(-1).query).get('ingredient'), 'bluelobster');
+
+let showEntry, removedEntry;
+const entries = [];
+const links = new WechatShareService({
+  getLaunchOptionsSync: () => ({query: {recipe: 'tomato-tofu@1'}}),
+  getEnterOptionsSync: () => ({
+    query: {source: 'share', page: 'recipe', recipe: 'shrimp-corn%401'}, scene: 1007,
+  }),
+  onShow: callback => { showEntry = callback; },
+  offShow: callback => { removedEntry = callback; },
+});
+links.listenForEntries(entry => entries.push(entry));
+assert.equal(entries[0].recipe, 'shrimp-corn@1', 'use the current entrance when reattaching');
+showEntry({query: {source: 'share', page: 'recipe', recipe: 'shrimp-corn%401'}, scene: 1007});
+assert.equal(entries.length, 1, 'duplicate launch/onShow is delivered once');
+showEntry({query: {page: 'collection', ingredient: 'matsutake'}});
+assert.equal(entries.at(-1).ingredient, 'matsutake');
+showEntry({query: {page: 'recipe', recipe: '../bad@1', creative: 'x'.repeat(101)}});
+assert.equal(entries.at(-1).recipe, undefined);
+assert.equal(entries.at(-1).query.creative, undefined);
+showEntry({query: {page: '__proto__', ingredient: '<script>'}});
+assert.equal(entries.at(-1).page, 'general');
+links.dispose();
+assert.equal(removedEntry, showEntry);
+
+const receivedRecipes = [];
+const legacyLinks = new WechatShareService({
+  getLaunchOptionsSync: () => ({query: {recipe: 'tomato-tofu@1'}}),
+});
+legacyLinks.listenForRecipes(key => receivedRecipes.push(key));
+assert.deepEqual(receivedRecipes, ['tomato-tofu@1']);
+legacyLinks.dispose();
+const fallbackRecipes = [];
+const fallbackLinks = new WechatShareService({
+  getEnterOptionsSync: () => { throw Error('unsupported'); },
+  getLaunchOptionsSync: () => ({query: {recipe: 'tomato-tofu@1'}}),
+});
+fallbackLinks.listenForRecipes(key => fallbackRecipes.push(key));
+assert.deepEqual(fallbackRecipes, ['tomato-tofu@1']);
+fallbackLinks.dispose();
 console.log('WeChat share: five themed page covers, a common cover, friend/menu/timeline and recipe links OK');

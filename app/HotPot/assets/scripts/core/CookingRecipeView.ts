@@ -4,6 +4,7 @@ import {getIngredient, IngredientType} from '../data/GameData';
 import {getPageTheme} from '../data/PageTheme';
 import {drawCookingDish} from './CookingRingView';
 import {designHit, designNode, designSurface, designText} from './HotPotDesignUi';
+import {COOKING_TRIAL} from './CookingAccess';
 
 type DrawFood = (parent: Node, id: IngredientType, x: number, y: number, size: number) => void;
 
@@ -36,6 +37,7 @@ const photoByDish = new Map<string, {sheet: Sheet; index: number; flavor: string
 (Object.keys(GALLERY) as Sheet[]).forEach(sheet => {
   GALLERY[sheet].forEach(([id, flavor], index) => photoByDish.set(id, {sheet, index, flavor}));
 });
+photoByDish.set(COOKING_TRIAL.id, photoByDish.get('tomato-tofu')!);
 const textures = new Map<Sheet, Promise<Texture2D>>();
 const frames = new Map<string, SpriteFrame>();
 
@@ -55,6 +57,7 @@ export function cookingRecipeAppearance() {
 }
 
 export function cookingRecipeFlavor(dish: Recipe): string {
+  if (dish.id === COOKING_TRIAL.id) return '食材已备好，转环解扣，试做一锅番茄豆腐汤。';
   return dish.practice ? '用最先发现的两种食材练习，每种 2 份。' : photoByDish.get(dish.id)?.flavor ?? '';
 }
 

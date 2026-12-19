@@ -107,6 +107,9 @@ export abstract class HotPotBoardActions extends HotPotView {
     this.refreshTileStates();
     this.renderTray();
     this.updateProgress();
+    if (!restored) {
+      this.promotion?.report('match_start', {level: this.levelIndex + 1});
+    }
     if (persist) {
       this.checkpointGame();
     }
@@ -330,6 +333,7 @@ export abstract class HotPotBoardActions extends HotPotView {
       return;
     }
 
+    this.promotion?.action('match');
     this.lastMoveSnapshot = {
       tray: this.tray.slice(),
       reserve: this.reserve.slice(),
