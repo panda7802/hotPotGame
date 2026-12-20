@@ -64,6 +64,9 @@ bash E:/codex/hotpot/hotPotGame/hotPotGame/tools/run_ad_test.sh --rounds 50 --re
 
 ### 关键参数
 - `--rounds N`：总轮数（默认 1）
+- `--max-taps 60`：触发托盘满失败的最大点牌次数（默认 60）
+- `--revive-full-min 7 --revive-full-max 9`：每轮连续测试看满 30s 复活的次数范围（默认 7~9 次）
+- `--revive-early-min 1 --revive-early-max 3`：每轮连续测试未满 30s 提前关闭的次数范围（默认 1~3 次）
 - `--main-flows-per-round 20`：每轮主流程次数（默认 20）
 - `--native-ads-per-round 50`：每轮原生模板广告点击测试次数（默认 50）
 - `--dwell-min 20 --dwell-max 60`：进入广告后随机停留秒数（默认 20~60 秒）

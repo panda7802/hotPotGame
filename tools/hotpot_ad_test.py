@@ -682,13 +682,14 @@ class HotPotAdTester:
         self.dev.click(*COORDS["restart_confirm_btn"])
         time.sleep(1.2)
 
-    def trigger_board_failure(self, max_taps: int = 32) -> bool:
+    def trigger_board_failure(self, max_taps: Optional[int] = None, allow_restart: bool = True) -> bool:
         """Taps tiles on the Level 3 board until '托盘满啦' failure dialog appears."""
+        limit = max_taps if max_taps is not None else self.args.max_taps
         pts = list(COORDS["board_points"])
         self.rng.shuffle(pts)
         taps = 0
         restarted = False
-        while taps < max_taps:
+        while taps < limit:
             img = self.dev.screenshot()
             if ScreenAnalyzer.is_victory_dialog_open(img):
                 # Beat Level 1 or 2 -> advance to next level toward Level 3!
@@ -699,7 +700,7 @@ class HotPotAdTester:
                 continue
             if ScreenAnalyzer.is_failure_dialog_open(img):
                 return True
-            if taps == 12 and not restarted:
+            if allow_restart and taps == 20 and not restarted:
                 # Board may already be in gameEnded (full tray with dismissed modal)
                 self.restart_current_level()
                 restarted = True
@@ -751,9 +752,15 @@ class HotPotAdTester:
     # -----------------------------------------------------------------------
     def test_rewarded_video_revives(self, round_idx: int) -> None:
         self.ensure_back_in_hotpot(want_main_board=True)
+        full_target = self.rng.randint(self.args.revive_full_min, self.args.revive_full_max)
+        early_target = self.rng.randint(self.args.revive_early_min, self.args.revive_early_max)
+        self.log_event(
+            round_idx, "rewarded_plan", "level3", "start",
+            f"full_30s={full_target}, early_close={early_target}, max_taps={self.args.max_taps}"
+        )
 
         # Ensure we reach the 2nd+ failure on Level 3 where rewarded video is required.
-        if not self.trigger_board_failure():
+        if not self.trigger_board_failure(allow_restart=True):
             self.log_event(round_idx, "rewarded_setup", "level3", "failed", "could_not_trigger_failure")
             return
 
@@ -762,34 +769,53 @@ class HotPotAdTester:
         time.sleep(4.5)
         img = self.dev.screenshot()
 
+        full_done = 0
         if ScreenAnalyzer.is_on_main_game_board(img):
-            # That was the free revive! Now trigger 2nd failure for the actual rewarded video test.
+            # That was the free revive! Now trigger 2nd failure for the actual rewarded video tests.
             self.log_event(round_idx, "free_revive", "level3", "used", "1st_failure_free_revive_consumed")
-            if not self.trigger_board_failure():
-                self.log_event(round_idx, "rewarded_setup", "level3", "failed", "could_not_trigger_2nd_failure")
-                return
-            # Now run Test 1 (Full 30s)
-            self._run_single_rewarded_test(round_idx, watch_full=True)
         elif ScreenAnalyzer.is_rewarded_video_playing(img):
-            # Already inside rewarded video ad! Complete Test 1 (Full 30s) right here.
+            # Already inside rewarded video ad! Complete Full Test #1 right here.
             self._complete_active_rewarded_ad(round_idx, watch_full=True, elapsed_so_far=4.5)
+            full_done = 1
         else:
-            # Maybe ad failed to open on 2nd failure
+            # Ad did not open on 1st attempt
             self.stats.rewarded_full_attempts += 1
             self.stats.rewarded_failed_to_open += 1
             self.stats.total_ad_failed_to_open += 1
-            self.log_event(round_idx, "rewarded_full", "level3", "ad_failed_to_open", "not_playing_after_click")
+            self.log_event(round_idx, "rewarded_full", "level3", "ad_failed_to_open", "attempt #1 not_playing_after_click")
+            full_done = 1
 
-        # Now run Test 2 (Early close <30s -> should NOT revive)
-        self.ensure_back_in_hotpot(want_main_board=True)
-        if not self.trigger_board_failure():
-            self.log_event(round_idx, "rewarded_early", "level3", "failed", "could_not_trigger_failure")
-            return
-        self._run_single_rewarded_test(round_idx, watch_full=False)
+        # Run remaining consecutive 30s full-watch revive tests (7..9 total)
+        for i in range(full_done + 1, full_target + 1):
+            img = self.dev.screenshot()
+            if not ScreenAnalyzer.is_failure_dialog_open(img):
+                self.ensure_back_in_hotpot(want_main_board=True)
+                if not self.trigger_board_failure(allow_restart=False):
+                    self.log_event(
+                        round_idx, "rewarded_full", "level3", "failed",
+                        f"attempt #{i} could_not_trigger_failure"
+                    )
+                    break
+            self._run_single_rewarded_test(round_idx, watch_full=True)
+            time.sleep(1.5)
 
-        # Restart level cleanly after early close test so main flows start on an active board
+        # Run consecutive early-close (<30s -> should NOT revive) tests (1..3 total)
+        for j in range(1, early_target + 1):
+            img = self.dev.screenshot()
+            if not ScreenAnalyzer.is_failure_dialog_open(img):
+                self.ensure_back_in_hotpot(want_main_board=True)
+                if not self.trigger_board_failure(allow_restart=False):
+                    self.log_event(
+                        round_idx, "rewarded_early", "level3", "failed",
+                        f"attempt #{j} could_not_trigger_failure"
+                    )
+                    break
+            self._run_single_rewarded_test(round_idx, watch_full=False)
+            time.sleep(1.5)
+
+        # Restart level cleanly after rewarded tests so main flows start on an active board
         self.restart_current_level()
-        self.ensure_back_in_hotpot(want_main_board=True)
+        self._on_main_board, _ = self.ensure_back_in_hotpot(want_main_board=True)
 
     def _run_single_rewarded_test(self, round_idx: int, watch_full: bool) -> None:
         self.dev.click(*COORDS["fail_primary_btn"])
@@ -1134,6 +1160,11 @@ class HotPotAdTester:
 def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="锅里捞啥 HarmonyOS WeChat Mini Game Ad Tester")
     p.add_argument("--rounds", type=int, default=1, help="Number of rounds to run (default: 1, full stress test: 50)")
+    p.add_argument("--max-taps", type=int, default=60, help="Max board taps to trigger tray-full failure (default: 60)")
+    p.add_argument("--revive-full-min", type=int, default=7, help="Min consecutive 30s full-watch revives per round (default: 7)")
+    p.add_argument("--revive-full-max", type=int, default=9, help="Max consecutive 30s full-watch revives per round (default: 9)")
+    p.add_argument("--revive-early-min", type=int, default=1, help="Min consecutive early-close (<30s) tests per round (default: 1)")
+    p.add_argument("--revive-early-max", type=int, default=3, help="Max consecutive early-close (<30s) tests per round (default: 3)")
     p.add_argument("--main-flows-per-round", type=int, default=20, help="Main game flows per round (default: 20)")
     p.add_argument("--native-ads-per-round", type=int, default=50, help="Native template ads per round (default: 50)")
     p.add_argument("--dwell-min", type=int, default=20, help="Min dwell seconds inside native ad (default: 20)")
