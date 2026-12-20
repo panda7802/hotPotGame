@@ -2131,3 +2131,130 @@
 2026-12-20 21:11:09,16,native_ad_enter,collection,entered,ad #50 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=29s
 2026-12-20 21:12:05,16,native_ad_return,collection,returned_ok,ad #50
 2026-12-20 21:12:05,16,round_end,system,done,"{""round"": 16, ""started_at"": ""2026-12-20 19:48:27"", ""ended_at"": ""2026-12-20 21:12:05"", ""ad_entries"": 46, ""revive_success"": 1, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 6, ""main_flows"": 19, ""native_ads_tested"": 50}"
+2026-12-20 22:33:51,17,round_start,system,start,round 17/17
+2026-12-20 22:34:07,17,rewarded_plan,level3,start,"full_30s=7, early_close=3, max_taps=60"
+2026-12-20 22:35:14,17,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 22:36:08,17,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 22:37:16,17,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 22:38:23,17,rewarded_full,level3,failed,attempt #3 could_not_trigger_failure
+2026-12-20 22:39:42,17,rewarded_early,level3,failed,attempt #1 could_not_trigger_failure
+2026-12-20 22:39:55,17,main_flow,board,ok,flow #1
+2026-12-20 22:40:12,17,native_ad_enter,collection,entered,"ad #1 | 源头好货品质保障价格更低 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=20s"
+2026-12-20 22:40:48,17,native_ad_return,collection,returned_ok,ad #1
+2026-12-20 22:41:04,17,native_ad_enter,collection,entered,ad #2 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=51s
+2026-12-20 22:42:15,17,native_ad_return,collection,returned_ok,ad #2
+2026-12-20 22:42:19,17,main_flow,board,ok,flow #2
+2026-12-20 22:42:36,17,native_ad_enter,achievements,entered,ad #3 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=41s
+2026-12-20 22:43:42,17,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 22:43:59,17,native_ad_enter,collection,entered,ad #4 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=41s
+2026-12-20 22:44:59,17,native_ad_return,collection,returned_ok,ad #4
+2026-12-20 22:45:15,17,native_ad_enter,collection,entered,ad #5 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=37s
+2026-12-20 22:46:11,17,native_ad_return,collection,returned_ok,ad #5
+2026-12-20 22:46:17,17,main_flow,board,ok,flow #3
+2026-12-20 22:46:33,17,native_ad_enter,collection,entered,ad #6 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=34s
+2026-12-20 22:47:26,17,native_ad_return,collection,returned_ok,ad #6
+2026-12-20 22:47:43,17,native_ad_enter,achievements,entered,ad #7 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=46s
+2026-12-20 22:48:55,17,native_ad_return,achievements,returned_ok,ad #7
+2026-12-20 22:49:00,17,main_flow,board,ok,flow #4
+2026-12-20 22:49:18,17,native_ad_enter,achievements,entered,ad #8 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=53s
+2026-12-20 22:50:36,17,native_ad_return,achievements,returned_ok,ad #8
+2026-12-20 22:50:54,17,native_ad_enter,achievements,entered,ad #9 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=23s
+2026-12-20 22:51:42,17,native_ad_return,achievements,returned_ok,ad #9
+2026-12-20 22:51:59,17,native_ad_enter,achievements,entered,ad #10 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=25s
+2026-12-20 22:52:52,17,native_ad_return,achievements,returned_ok,ad #10
+2026-12-20 22:52:56,17,main_flow,board,ok,flow #5
+2026-12-20 22:53:14,17,native_ad_enter,achievements,entered,ad #11 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=22s
+2026-12-20 22:54:05,17,native_ad_return,achievements,returned_ok,ad #11
+2026-12-20 22:54:23,17,native_ad_enter,achievements,entered,ad #12 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=28s
+2026-12-20 22:55:19,17,native_ad_return,achievements,returned_ok,ad #12
+2026-12-20 22:55:24,17,main_flow,board,ok,flow #6
+2026-12-20 22:55:41,17,native_ad_enter,collection,entered,ad #13 | 现在点开像开盲盒，价格好到让人... | in_wechat_ad_page | dwell=27s
+2026-12-20 22:56:30,17,native_ad_return,collection,returned_ok,ad #13
+2026-12-20 22:56:48,17,native_ad_enter,collection,entered,ad #14 | 现在点开像开盲盒，价格好到让人愣住[... | in_wechat_ad_page | dwell=34s
+2026-12-20 22:57:43,17,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 22:58:01,17,native_ad_enter,achievements,entered,ad #15 | 现在点开像开盲盒，价格好到让人愣住[... | in_wechat_ad_page | dwell=32s
+2026-12-20 22:59:02,17,native_ad_return,achievements,returned_ok,ad #15
+2026-12-20 22:59:06,17,main_flow,board,ok,flow #7
+2026-12-20 22:59:24,17,native_ad_enter,achievements,entered,ad #16 | 【特卖通知】活动开启[抓狂]选来选去还是这... | in_wechat_ad_page | dwell=27s
+2026-12-20 23:00:47,17,native_ad_return,achievements,returned_ok,ad #16
+2026-12-20 23:01:03,17,native_ad_enter,collection,entered,ad #17 | 最近搞活动，汤锅都降价了！[哇] | in_wechat_ad_page | dwell=36s
+2026-12-20 23:02:00,17,native_ad_return,collection,returned_ok,ad #17
+2026-12-20 23:02:03,17,main_flow,board,ok,flow #8
+2026-12-20 23:02:22,17,native_ad_enter,achievements,entered,ad #18 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=41s
+2026-12-20 23:03:32,17,native_ad_return,achievements,returned_ok,ad #18
+2026-12-20 23:03:49,17,native_ad_enter,achievements,entered,ad #19 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=42s
+2026-12-20 23:05:00,17,native_ad_return,achievements,returned_ok,ad #19
+2026-12-20 23:05:19,17,native_ad_enter,achievements,entered,ad #20 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=28s
+2026-12-20 23:06:16,17,native_ad_return,achievements,returned_ok,ad #20
+2026-12-20 23:06:20,17,main_flow,board,ok,flow #9
+2026-12-20 23:06:38,17,native_ad_enter,achievements,entered,ad #21 | 买对了！这里的眼霜/眼部精华雏菊... | in_wechat_ad_page | dwell=33s
+2026-12-20 23:07:41,17,native_ad_return,achievements,returned_ok,ad #21
+2026-12-20 23:07:59,17,native_ad_enter,achievements,entered,ad #22 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=37s
+2026-12-20 23:09:29,17,native_ad_return,achievements,returned_ok,ad #22
+2026-12-20 23:09:35,17,main_flow,board,ok,flow #10
+2026-12-20 23:09:53,17,native_ad_enter,achievements,entered,ad #23 | 【特卖通知】活动开启[抓狂]选来选去还是这... | in_wechat_ad_page | dwell=21s
+2026-12-20 23:10:43,17,native_ad_return,achievements,returned_ok,ad #23
+2026-12-20 23:10:59,17,native_ad_enter,collection,entered,ad #24 | 【特卖通知】活动开启[抓狂]选来选去还是这... | in_wechat_ad_page | dwell=43s
+2026-12-20 23:12:02,17,native_ad_return,collection,returned_ok,ad #24
+2026-12-20 23:12:19,17,native_ad_enter,collection,entered,ad #25 | 线上学中医专长，师承课程助力资... | in_wechat_ad_page | dwell=23s
+2026-12-20 23:13:02,17,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 23:13:06,17,main_flow,board,ok,flow #11
+2026-12-20 23:13:23,17,native_ad_enter,collection,entered,ad #26 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=21s
+2026-12-20 23:14:03,17,native_ad_return,collection,returned_ok,ad #26
+2026-12-20 23:14:19,17,native_ad_enter,collection,entered,ad #27 | 【热卖TOP】炒锅！到手价格超美丽[呲牙] | in_wechat_ad_page | dwell=58s
+2026-12-20 23:15:36,17,native_ad_return,collection,returned_ok,ad #27
+2026-12-20 23:15:40,17,main_flow,board,ok,flow #12
+2026-12-20 23:15:57,17,native_ad_enter,achievements,entered,ad #28 | 这个价格没看错吧？省了不止一点点！ | in_wechat_ad_page | dwell=46s
+2026-12-20 23:17:07,17,native_ad_return,achievements,returned_ok,ad #28
+2026-12-20 23:17:25,17,native_ad_enter,achievements,entered,ad #29 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=38s
+2026-12-20 23:18:27,17,native_ad_return,achievements,returned_ok,ad #29
+2026-12-20 23:18:44,17,native_ad_enter,achievements,entered,ad #30 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=28s
+2026-12-20 23:19:50,17,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 23:19:54,17,main_flow,board,ok,flow #13
+2026-12-20 23:20:10,17,native_ad_enter,collection,entered,ad #31 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=60s
+2026-12-20 23:21:43,17,native_ad_return,collection,returned_ok,ad #31
+2026-12-20 23:22:00,17,native_ad_enter,achievements,entered,ad #32 | 这个价格没看错吧？省了不止一点点！ | in_wechat_ad_page | dwell=52s
+2026-12-20 23:23:31,17,native_ad_return,achievements,returned_ok,ad #32
+2026-12-20 23:23:36,17,main_flow,board,ok,flow #14
+2026-12-20 23:23:52,17,native_ad_enter,collection,entered,ad #33 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=27s
+2026-12-20 23:24:52,17,native_ad_return,collection,returned_ok,ad #33
+2026-12-20 23:25:09,17,native_ad_enter,achievements,entered,ad #34 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=59s
+2026-12-20 23:26:46,17,native_ad_return,achievements,returned_ok,ad #34
+2026-12-20 23:27:04,17,native_ad_enter,achievements,entered,ad #35 | 这个价格没看错吧？省了不止一点点！ | in_wechat_ad_page | dwell=22s
+2026-12-20 23:28:04,17,native_ad_return,achievements,returned_ok,ad #35
+2026-12-20 23:28:09,17,main_flow,board,ok,flow #15
+2026-12-20 23:28:25,17,native_ad_enter,collection,entered,ad #36 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=39s
+2026-12-20 23:29:36,17,native_ad_return,collection,returned_ok,ad #36
+2026-12-20 23:29:54,17,native_ad_enter,achievements,entered,ad #37 | 现在点开像开盲盒，价格好到让人愣住[... | in_wechat_ad_page | dwell=24s
+2026-12-20 23:30:56,17,native_ad_return,achievements,returned_ok,ad #37
+2026-12-20 23:31:00,17,main_flow,board,ok,flow #16
+2026-12-20 23:31:17,17,native_ad_enter,achievements,entered,ad #38 | 这个价格没看错吧？省了不止一点点！ | in_wechat_ad_page | dwell=25s
+2026-12-20 23:32:20,17,native_ad_return,achievements,returned_ok,ad #38
+2026-12-20 23:32:37,17,native_ad_enter,achievements,entered,ad #39 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=47s
+2026-12-20 23:34:03,17,native_ad_return,achievements,returned_ok,ad #39
+2026-12-20 23:34:20,17,native_ad_enter,achievements,entered,ad #40 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=55s
+2026-12-20 23:35:54,17,native_ad_return,achievements,returned_ok,ad #40
+2026-12-20 23:35:57,17,main_flow,board,ok,flow #17
+2026-12-20 23:36:13,17,native_ad_enter,collection,entered,ad #41 | 【热卖TOP】炒锅！到手价格超美丽[呲牙] | in_wechat_ad_page | dwell=44s
+2026-12-20 23:37:29,17,native_ad_return,collection,returned_ok,ad #41
+2026-12-20 23:37:45,17,native_ad_enter,collection,entered,ad #42 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=43s
+2026-12-20 23:38:40,17,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 23:38:44,17,main_flow,board,ok,flow #18
+2026-12-20 23:39:02,17,native_ad,achievements,ad_not_loaded,ad #43
+2026-12-20 23:40:05,17,native_ad_enter,collection,entered,ad #44 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=33s
+2026-12-20 23:41:10,17,native_ad_return,collection,returned_ok,ad #44
+2026-12-20 23:41:25,17,native_ad_enter,collection,entered,ad #45 | 国表巴宝莉简直神仙价！今日超美丽价格到... | in_wechat_ad_page | dwell=60s
+2026-12-20 23:42:57,17,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 23:43:00,17,main_flow,board,ok,flow #19
+2026-12-20 23:43:18,17,native_ad_enter,achievements,entered,ad #46 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=55s
+2026-12-20 23:44:51,17,native_ad_return,achievements,returned_ok,ad #46
+2026-12-20 23:45:07,17,native_ad_enter,collection,entered,ad #47 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=43s
+2026-12-20 23:46:23,17,native_ad_return,collection,returned_ok,ad #47
+2026-12-20 23:46:27,17,main_flow,board,ok,flow #20
+2026-12-20 23:46:43,17,native_ad_enter,collection,entered,ad #48 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=58s
+2026-12-20 23:48:13,17,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 23:48:31,17,native_ad_enter,achievements,entered,ad #49 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=26s
+2026-12-20 23:49:22,17,native_ad_return,achievements,returned_ok,ad #49
+2026-12-20 23:49:39,17,native_ad_enter,achievements,entered,ad #50 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=22s
+2026-12-20 23:50:40,17,native_ad_return,achievements,returned_ok,ad #50
+2026-12-20 23:50:40,17,round_end,system,done,"{""round"": 17, ""started_at"": ""2026-12-20 22:33:44"", ""ended_at"": ""2026-12-20 23:50:40"", ""ad_entries"": 51, ""revive_success"": 2, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 1, ""main_flows"": 20, ""native_ads_tested"": 50}"

@@ -81,13 +81,13 @@ COORDS = {
     # WeChat capsule close button (top-right ◎) & Ad landing page close button (top-left ×)
     "wx_capsule_close": (1140, 185),
     "wx_ad_close_x": (98, 224),
-    # Level 3 board tap grid (5 x 4)
+    # Level 3 board tap grid (5 x 5, shifted upward to stay above the '寄存区' reserve bar at y~1750)
     "board_points": [
-        (565, 1030), (770, 1030),
-        (265, 1200), (465, 1200), (665, 1200), (865, 1200), (1065, 1200),
-        (265, 1375), (465, 1375), (665, 1375), (865, 1375), (1065, 1375),
-        (265, 1550), (465, 1550), (665, 1550), (865, 1550), (1065, 1550),
-        (465, 1700), (665, 1700), (865, 1700),
+        (360, 980), (540, 980), (720, 980), (900, 980),
+        (260, 1130), (445, 1130), (630, 1130), (815, 1130), (1000, 1130),
+        (260, 1280), (445, 1280), (630, 1280), (815, 1280), (1000, 1280),
+        (260, 1430), (445, 1430), (630, 1430), (815, 1430), (1000, 1430),
+        (260, 1580), (445, 1580), (630, 1580), (815, 1580), (1000, 1580),
     ],
 }
 
@@ -750,13 +750,30 @@ class HotPotAdTester:
     # -----------------------------------------------------------------------
     # Phase A: Rewarded Video Revive Tests (Full >=30s + Early <30s)
     # -----------------------------------------------------------------------
+    def _recover_level3_rewarded_modal(self, round_idx: int) -> bool:
+        """Restarts level, consumes the 1st free revive, and reaches the 2nd failure modal ('看视频复活')."""
+        self.restart_current_level()
+        self.ensure_back_in_hotpot(want_main_board=True)
+        if not self.trigger_board_failure(allow_restart=False):
+            return False
+        self.dev.click(*COORDS["fail_primary_btn"])
+        time.sleep(3.5)
+        img = self.dev.screenshot()
+        if ScreenAnalyzer.is_on_main_game_board(img):
+            self.log_event(round_idx, "free_revive", "level3", "used", "free_revive_consumed_after_board_reset")
+            return self.trigger_board_failure(allow_restart=False)
+        return ScreenAnalyzer.is_failure_dialog_open(img) or ScreenAnalyzer.is_rewarded_video_playing(img)
+
     def test_rewarded_video_revives(self, round_idx: int) -> None:
         self.ensure_back_in_hotpot(want_main_board=True)
-        full_target = self.rng.randint(self.args.revive_full_min, self.args.revive_full_max)
-        early_target = self.rng.randint(self.args.revive_early_min, self.args.revive_early_max)
+        total_rewarded = self.args.rewarded_ads_per_round
+        full_min = min(self.args.revive_full_min, total_rewarded)
+        full_max = min(self.args.revive_full_max, total_rewarded)
+        full_target = self.rng.randint(full_min, max(full_min, full_max))
+        early_target = max(0, total_rewarded - full_target)
         self.log_event(
             round_idx, "rewarded_plan", "level3", "start",
-            f"full_30s={full_target}, early_close={early_target}, max_taps={self.args.max_taps}"
+            f"total={total_rewarded} (full_30s={full_target}, early_close={early_target}), max_taps={self.args.max_taps}"
         )
 
         # Ensure we reach the 2nd+ failure on Level 3 where rewarded video is required.
@@ -785,31 +802,34 @@ class HotPotAdTester:
             self.log_event(round_idx, "rewarded_full", "level3", "ad_failed_to_open", "attempt #1 not_playing_after_click")
             full_done = 1
 
-        # Run remaining consecutive 30s full-watch revive tests (7..9 total)
+        # Run remaining consecutive 30s full-watch revive tests (default 30..35 total)
         for i in range(full_done + 1, full_target + 1):
             img = self.dev.screenshot()
             if not ScreenAnalyzer.is_failure_dialog_open(img):
                 self.ensure_back_in_hotpot(want_main_board=True)
                 if not self.trigger_board_failure(allow_restart=False):
-                    self.log_event(
-                        round_idx, "rewarded_full", "level3", "failed",
-                        f"attempt #{i} could_not_trigger_failure"
-                    )
-                    break
+                    # Board may have been cleared or stuck -> reset level and re-enter 2nd failure
+                    if not self._recover_level3_rewarded_modal(round_idx):
+                        self.log_event(
+                            round_idx, "rewarded_full", "level3", "failed",
+                            f"attempt #{i} could_not_trigger_failure_after_reset"
+                        )
+                        continue
             self._run_single_rewarded_test(round_idx, watch_full=True)
             time.sleep(1.5)
 
-        # Run consecutive early-close (<30s -> should NOT revive) tests (1..3 total)
+        # Run remaining early-close (<30s -> should NOT revive) tests (default 5..10 so total=40)
         for j in range(1, early_target + 1):
             img = self.dev.screenshot()
             if not ScreenAnalyzer.is_failure_dialog_open(img):
                 self.ensure_back_in_hotpot(want_main_board=True)
                 if not self.trigger_board_failure(allow_restart=False):
-                    self.log_event(
-                        round_idx, "rewarded_early", "level3", "failed",
-                        f"attempt #{j} could_not_trigger_failure"
-                    )
-                    break
+                    if not self._recover_level3_rewarded_modal(round_idx):
+                        self.log_event(
+                            round_idx, "rewarded_early", "level3", "failed",
+                            f"attempt #{j} could_not_trigger_failure_after_reset"
+                        )
+                        continue
             self._run_single_rewarded_test(round_idx, watch_full=False)
             time.sleep(1.5)
 
@@ -1161,12 +1181,11 @@ def parse_args() -> argparse.Namespace:
     p = argparse.ArgumentParser(description="锅里捞啥 HarmonyOS WeChat Mini Game Ad Tester")
     p.add_argument("--rounds", type=int, default=1, help="Number of rounds to run (default: 1, full stress test: 50)")
     p.add_argument("--max-taps", type=int, default=60, help="Max board taps to trigger tray-full failure (default: 60)")
-    p.add_argument("--revive-full-min", type=int, default=7, help="Min consecutive 30s full-watch revives per round (default: 7)")
-    p.add_argument("--revive-full-max", type=int, default=9, help="Max consecutive 30s full-watch revives per round (default: 9)")
-    p.add_argument("--revive-early-min", type=int, default=1, help="Min consecutive early-close (<30s) tests per round (default: 1)")
-    p.add_argument("--revive-early-max", type=int, default=3, help="Max consecutive early-close (<30s) tests per round (default: 3)")
+    p.add_argument("--rewarded-ads-per-round", type=int, default=40, help="Total rewarded video ad tests per round (default: 40)")
+    p.add_argument("--revive-full-min", type=int, default=30, help="Min 30s full-watch revives per round (default: 30)")
+    p.add_argument("--revive-full-max", type=int, default=35, help="Max 30s full-watch revives per round (default: 35)")
     p.add_argument("--main-flows-per-round", type=int, default=20, help="Main game flows per round (default: 20)")
-    p.add_argument("--native-ads-per-round", type=int, default=50, help="Native template ads per round (default: 50)")
+    p.add_argument("--native-ads-per-round", type=int, default=10, help="Native template ads per round (default: 10)")
     p.add_argument("--dwell-min", type=int, default=20, help="Min dwell seconds inside native ad (default: 20)")
     p.add_argument("--dwell-max", type=int, default=60, help="Max dwell seconds inside native ad (default: 60)")
     p.add_argument("--rest-min", type=int, default=300, help="Min rest seconds between rounds (default: 300 = 5 min)")
