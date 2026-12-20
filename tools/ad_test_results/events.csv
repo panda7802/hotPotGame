@@ -1216,3 +1216,680 @@
 2026-12-19 22:26:18,9,native_ad_enter,collection,entered,"ad #34 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=26s"
 2026-12-19 22:28:23,9,native_ad_return,collection,returned_ok,ad #34
 2026-12-19 22:28:50,9,native_ad_enter,collection,entered,"ad #35 | 立即参与薅羊毛! | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=47s"
+2026-12-19 22:30:26,9,native_ad_return,collection,returned_ok,ad #35
+2026-12-19 22:30:35,9,main_flow,board,ok,flow #15
+2026-12-19 22:31:15,9,native_ad_enter,achievements,entered,ad #36 | 这价格，离谱！ | in_wechat_ad_page | dwell=57s
+2026-12-19 22:32:41,9,native_ad_return,achievements,returned_ok,ad #36
+2026-12-19 22:33:01,9,native_ad_enter,collection,entered,"ad #37 | 上快手捡漏超低价 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=45s"
+2026-12-19 22:34:04,9,native_ad_return,collection,returned_ok,ad #37
+2026-12-19 22:34:09,9,main_flow,board,ok,flow #16
+2026-12-19 22:34:28,9,native_ad_enter,collection,entered,"ad #38 | 关注不迷路热门游戏攻略不错过 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=43s"
+2026-12-19 22:35:27,9,native_ad_return,collection,returned_ok,ad #38
+2026-12-19 22:35:47,9,native_ad_enter,achievements,entered,"ad #39 | 各种精彩内容总有你想要的那一份快乐 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=60s"
+2026-12-19 22:37:10,9,native_ad_return,achievements,returned_ok,ad #39
+2026-12-19 22:37:26,9,native_ad_enter,achievements,entered,ad #40 | 意外获得读心术，渣男绿茶心机全被我... | in_wechat_ad_page | dwell=32s
+2026-12-19 22:38:46,9,native_ad_return,achievements,returned_ok,ad #40
+2026-12-19 22:38:51,9,main_flow,board,ok,flow #17
+2026-12-19 22:39:11,9,native_ad_enter,achievements,entered,"ad #41 | 快手清仓最后机会 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=52s"
+2026-12-19 22:40:26,9,native_ad_return,achievements,returned_ok,ad #41
+2026-12-19 22:40:46,9,native_ad_enter,achievements,entered,"ad #42 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=30s"
+2026-12-19 22:41:40,9,native_ad_return,achievements,returned_ok,ad #42
+2026-12-19 22:41:44,9,main_flow,board,ok,flow #18
+2026-12-19 22:42:04,9,native_ad_enter,achievements,entered,"ad #43 | 快手秒杀即将开始 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=43s"
+2026-12-19 22:43:09,9,native_ad_return,achievements,returned_ok,ad #43
+2026-12-19 22:43:25,9,native_ad_enter,collection,entered,ad #44 | 【促销通知】特卖专场[色]今天这活动... | in_wechat_ad_page | dwell=34s
+2026-12-19 22:44:17,9,native_ad_return,collection,returned_ok,ad #44
+2026-12-19 22:44:37,9,native_ad_enter,achievements,entered,"ad #45 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=58s"
+2026-12-19 22:45:57,9,native_ad_return,achievements,returned_ok,ad #45
+2026-12-19 22:46:02,9,main_flow,board,ok,flow #19
+2026-12-19 22:46:20,9,native_ad_enter,collection,entered,"ad #46 | 百元封顶快手大促 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=46s"
+2026-12-19 22:47:22,9,native_ad_return,collection,returned_ok,ad #46
+2026-12-19 22:47:41,9,native_ad_enter,collection,entered,"ad #47 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=44s"
+2026-12-19 22:48:42,9,native_ad_return,collection,returned_ok,ad #47
+2026-12-19 22:48:47,9,main_flow,board,ok,flow #20
+2026-12-19 22:49:06,9,native_ad_enter,collection,entered,"ad #48 | 【特价通知】太满足了家人们！ | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=57s"
+2026-12-19 22:50:19,9,native_ad_return,collection,returned_ok,ad #48
+2026-12-19 22:50:36,9,native_ad_enter,achievements,entered,ad #49 | 悬念持续在线，好奇心拉满 | in_wechat_ad_page | dwell=59s
+2026-12-19 22:53:02,9,native_ad_return,achievements,return_warn,ad #49
+2026-12-19 22:53:43,9,native_ad_enter,achievements,entered,"ad #50 | 快手清仓最后机会 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=25s"
+2026-12-19 22:54:30,9,native_ad_return,achievements,returned_ok,ad #50
+2026-12-19 22:54:30,9,round_end,system,done,"{""round"": 9, ""started_at"": ""2026-12-19 21:38:34"", ""ended_at"": ""2026-12-19 22:54:30"", ""ad_entries"": 48, ""revive_success"": 0, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 2, ""main_flows"": 20, ""native_ads_tested"": 50}"
+2026-12-19 22:54:30,9,round_rest,system,sleeping,resting 300s (5.0 min) before round 10
+2026-12-19 22:59:33,10,round_start,system,start,round 10/11
+2026-12-19 23:00:11,10,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-19 23:00:54,10,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-19 23:01:27,10,rewarded_early,level3,no_revive_ok,closed_early_stayed_on_failure_modal
+2026-12-19 23:01:41,10,main_flow,board,ok,flow #1
+2026-12-19 23:01:56,10,native_ad_enter,collection,entered,ad #1 | 女饲养员躺老虎怀中睡觉，不料老虎睡醒当场翻脸，镜头拍下全过... | in_wechat_ad_page | dwell=47s
+2026-12-19 23:03:29,10,native_ad_return,collection,returned_ok,ad #1
+2026-12-19 23:03:47,10,native_ad_enter,collection,entered,"ad #2 | 超级秒杀快手专场 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=51s"
+2026-12-19 23:04:55,10,native_ad_return,collection,returned_ok,ad #2
+2026-12-19 23:05:00,10,main_flow,board,ok,flow #2
+2026-12-19 23:05:19,10,native_ad_enter,achievements,entered,"ad #3 | 快手秒杀即将开始 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=50s"
+2026-12-19 23:06:33,10,native_ad_return,achievements,returned_ok,ad #3
+2026-12-19 23:06:48,10,native_ad_enter,collection,entered,ad #4 | 河马剧场新潮流，看短剧赚钱嗨翻天，别错过！ | in_wechat_ad_page | dwell=25s
+2026-12-19 23:07:31,10,native_ad_return,collection,returned_ok,ad #4
+2026-12-19 23:07:50,10,native_ad_enter,collection,entered,"ad #5 | 限时特惠，好物轻松带回家！ | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=42s"
+2026-12-19 23:08:49,10,native_ad_return,collection,returned_ok,ad #5
+2026-12-19 23:08:54,10,main_flow,board,ok,flow #3
+2026-12-19 23:09:11,10,native_ad_enter,achievements,entered,ad #6 | 连续碳纤维3D打印，900MPa高强度... | in_wechat_ad_page | dwell=21s
+2026-12-19 23:09:57,10,native_ad_return,achievements,returned_ok,ad #6
+2026-12-19 23:10:15,10,native_ad_enter,collection,entered,"ad #7 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=46s"
+2026-12-19 23:11:17,10,native_ad_return,collection,returned_ok,ad #7
+2026-12-19 23:11:21,10,main_flow,board,ok,flow #4
+2026-12-19 23:11:39,10,native_ad_enter,collection,entered,"ad #8 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=58s"
+2026-12-19 23:12:54,10,native_ad_return,collection,returned_ok,ad #8
+2026-12-19 23:13:10,10,native_ad_enter,collection,entered,ad #9 | 睡前追剧不花钱，河马剧场爆款短剧看到过瘾！ | in_wechat_ad_page | dwell=25s
+2026-12-19 23:13:54,10,native_ad_return,collection,returned_ok,ad #9
+2026-12-19 23:14:14,10,native_ad_enter,achievements,entered,"ad #10 | 快手爆款直降封顶 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=38s"
+2026-12-19 23:15:16,10,native_ad_return,achievements,returned_ok,ad #10
+2026-12-19 23:15:19,10,main_flow,board,ok,flow #5
+2026-12-19 23:15:38,10,native_ad_enter,collection,entered,"ad #11 | 快手爆款直降封顶 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=44s"
+2026-12-19 23:16:39,10,native_ad_return,collection,returned_ok,ad #11
+2026-12-19 23:16:57,10,native_ad_enter,collection,entered,"ad #12 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=43s"
+2026-12-19 23:17:57,10,native_ad_return,collection,returned_ok,ad #12
+2026-12-19 23:18:01,10,main_flow,board,ok,flow #6
+2026-12-19 23:18:21,10,native_ad_enter,achievements,entered,"ad #13 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=23s"
+2026-12-19 23:19:08,10,native_ad_return,achievements,returned_ok,ad #13
+2026-12-19 23:19:26,10,native_ad_enter,collection,entered,"ad #14 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=34s"
+2026-12-19 23:20:19,10,native_ad_return,collection,returned_ok,ad #14
+2026-12-19 23:20:38,10,native_ad_enter,collection,entered,"ad #15 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=32s"
+2026-12-19 23:21:25,10,native_ad_return,collection,returned_ok,ad #15
+2026-12-19 23:21:28,10,main_flow,board,ok,flow #7
+2026-12-19 23:21:48,10,native_ad_enter,collection,entered,"ad #16 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=51s"
+2026-12-19 23:22:55,10,native_ad_return,collection,returned_ok,ad #16
+2026-12-19 23:23:15,10,native_ad_enter,achievements,entered,"ad #17 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=36s"
+2026-12-19 23:24:13,10,native_ad_return,achievements,returned_ok,ad #17
+2026-12-19 23:24:17,10,main_flow,board,ok,flow #8
+2026-12-19 23:24:36,10,native_ad_enter,achievements,entered,"ad #18 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=37s"
+2026-12-19 23:25:36,10,native_ad_return,achievements,returned_ok,ad #18
+2026-12-19 23:25:54,10,native_ad_enter,collection,entered,"ad #19 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=40s"
+2026-12-19 23:26:50,10,native_ad_return,collection,returned_ok,ad #19
+2026-12-19 23:27:08,10,native_ad_enter,collection,entered,"ad #20 | 电商大促！快手小店还能买到这么便宜的 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=33s"
+2026-12-19 23:27:57,10,native_ad_return,collection,returned_ok,ad #20
+2026-12-19 23:28:01,10,main_flow,board,ok,flow #9
+2026-12-19 23:28:19,10,native_ad_enter,collection,entered,"ad #21 | 快手好物1折起疯抢 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=39s"
+2026-12-19 23:29:14,10,native_ad_return,collection,returned_ok,ad #21
+2026-12-19 23:29:32,10,native_ad_enter,collection,entered,"ad #22 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=42s"
+2026-12-19 23:30:29,10,native_ad_return,collection,returned_ok,ad #22
+2026-12-19 23:30:34,10,main_flow,board,ok,flow #10
+2026-12-19 23:30:54,10,native_ad_enter,achievements,entered,"ad #23 | 这价格，离谱！ | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=25s"
+2026-12-19 23:31:40,10,native_ad_return,achievements,returned_ok,ad #23
+2026-12-19 23:32:00,10,native_ad_enter,achievements,entered,"ad #24 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=20s"
+2026-12-19 23:32:42,10,native_ad_return,achievements,returned_ok,ad #24
+2026-12-19 23:33:02,10,native_ad_enter,achievements,entered,"ad #25 | 超级秒杀快手专场 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=29s"
+2026-12-19 23:33:53,10,native_ad_return,achievements,returned_ok,ad #25
+2026-12-19 23:33:57,10,main_flow,board,ok,flow #11
+2026-12-19 23:34:16,10,native_ad_enter,achievements,entered,"ad #26 | 超级秒杀快手专场 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=43s"
+2026-12-19 23:35:24,10,native_ad_return,achievements,returned_ok,ad #26
+2026-12-19 23:35:44,10,native_ad_enter,collection,entered,"ad #27 | 超级秒杀快手专场 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=24s"
+2026-12-19 23:36:27,10,native_ad_return,collection,returned_ok,ad #27
+2026-12-19 23:36:32,10,main_flow,board,ok,flow #12
+2026-12-19 23:36:53,10,native_ad_enter,achievements,entered,"ad #28 | 赚钱、会赚钱的app、赚零花钱 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=46s"
+2026-12-19 23:38:07,10,native_ad_return,achievements,returned_ok,ad #28
+2026-12-19 23:38:28,10,native_ad_enter,achievements,entered,"ad #29 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=49s"
+2026-12-19 23:39:45,10,native_ad_return,achievements,returned_ok,ad #29
+2026-12-19 23:40:05,10,native_ad_enter,achievements,entered,"ad #30 | 快手好物1折抢购 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=53s"
+2026-12-19 23:41:25,10,native_ad_return,achievements,returned_ok,ad #30
+2026-12-19 23:41:29,10,main_flow,board,ok,flow #13
+2026-12-19 23:41:48,10,native_ad_enter,achievements,entered,ad #31 | 最近的爆火剧！真是太上头了！来... | in_wechat_ad_page | dwell=57s
+2026-12-19 23:43:15,10,native_ad_return,achievements,returned_ok,ad #31
+2026-12-19 23:43:34,10,native_ad_enter,collection,entered,"ad #32 | 上快手抢购直降 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=60s"
+2026-12-19 23:44:54,10,native_ad_return,collection,returned_ok,ad #32
+2026-12-19 23:44:58,10,main_flow,board,ok,flow #14
+2026-12-19 23:45:19,10,native_ad_enter,achievements,entered,"ad #33 | 快手会员专享清仓 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=27s"
+2026-12-19 23:46:14,10,native_ad_return,achievements,returned_ok,ad #33
+2026-12-19 23:46:35,10,native_ad_enter,achievements,entered,"ad #34 | 上快手抢购破底 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=60s"
+2026-12-19 23:47:57,10,native_ad_return,achievements,returned_ok,ad #34
+2026-12-19 23:48:17,10,native_ad_enter,achievements,entered,"ad #35 | 上快手抢购破底 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=25s"
+2026-12-19 23:49:11,10,native_ad_return,achievements,returned_ok,ad #35
+2026-12-19 23:49:16,10,main_flow,board,ok,flow #15
+2026-12-19 23:49:33,10,native_ad_enter,collection,entered,ad #36 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=60s
+2026-12-19 23:50:58,10,native_ad_return,collection,returned_ok,ad #36
+2026-12-19 23:51:18,10,native_ad_enter,collection,entered,"ad #37 | 民生热点身边大事早知道 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=26s"
+2026-12-19 23:52:03,10,native_ad_return,collection,returned_ok,ad #37
+2026-12-19 23:52:09,10,main_flow,board,ok,flow #16
+2026-12-19 23:52:29,10,native_ad_enter,collection,entered,"ad #38 | 快手5折特惠专场 | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=41s"
+2026-12-19 23:53:30,10,native_ad_return,collection,returned_ok,ad #38
+2026-12-19 23:53:50,10,native_ad_enter,collection,entered,"ad #39 | 不会吧！不会吧！还有人不知道快... | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=37s"
+2026-12-19 23:54:47,10,native_ad_return,collection,returned_ok,ad #39
+2026-12-19 23:55:08,10,native_ad_enter,achievements,entered,"ad #40 | 服了！快手低价特卖这波真的香[哇] | external_app:com.kuaishou.hmapp,com.ohos.sceneboard | dwell=54s"
+2026-12-19 23:56:33,10,native_ad_return,achievements,returned_ok,ad #40
+2026-12-19 23:56:38,10,main_flow,board,ok,flow #17
+2026-12-19 23:57:00,10,native_ad_enter,achievements,entered,"ad #41 | 百元封顶快手大促 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=59s"
+2026-12-19 23:58:21,10,native_ad_return,achievements,returned_ok,ad #41
+2026-12-19 23:58:41,10,native_ad_enter,achievements,entered,"ad #42 | 闺蜜太会买东西了，快手低价秒杀超划算！ | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=23s"
+2026-12-19 23:59:34,10,native_ad_return,achievements,returned_ok,ad #42
+2026-12-19 23:59:39,10,main_flow,board,ok,flow #18
+2026-12-19 23:59:58,10,native_ad_enter,achievements,entered,ad #43 | 看短剧不仅不花钱，还能领红包，轻松... | in_wechat_ad_page | dwell=27s
+2026-12-20 00:00:58,10,native_ad_return,achievements,returned_ok,ad #43
+2026-12-20 00:01:16,10,native_ad_enter,achievements,entered,ad #44 | 相约雅兰《卧谈人生》第二季·石窟对... | in_wechat_ad_page | dwell=32s
+2026-12-20 00:02:01,10,native_ad_return,achievements,returned_ok,ad #44
+2026-12-20 00:02:20,10,native_ad_enter,achievements,entered,ad #45 | 拒绝身材臃肿，白开水加小胶囊，随餐一粒，140 到 280 斤都 | in_wechat_ad_page | dwell=21s
+2026-12-20 00:03:30,10,native_ad_return,achievements,returned_ok,ad #45
+2026-12-20 00:03:34,10,main_flow,board,ok,flow #19
+2026-12-20 00:03:52,10,native_ad_enter,achievements,entered,ad #46 | 这游戏没你想的那么简单 | in_wechat_ad_page | dwell=23s
+2026-12-20 00:04:47,10,native_ad_return,achievements,returned_ok,ad #46
+2026-12-20 00:05:05,10,native_ad_enter,achievements,entered,ad #47 | 买对了！这里的按摩椅奥佳华（OGAWA... | in_wechat_ad_page | dwell=26s
+2026-12-20 00:06:05,10,native_ad_return,achievements,returned_ok,ad #47
+2026-12-20 00:06:10,10,main_flow,board,ok,flow #20
+2026-12-20 00:06:27,10,native_ad_enter,collection,entered,ad #48 | 补气养血，活血化瘀，理气安神，活血胶囊来帮您！ | in_wechat_ad_page | dwell=41s
+2026-12-20 00:07:32,10,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 00:07:49,10,native_ad,collection,ad_not_loaded,ad #49
+2026-12-20 00:08:15,10,native_ad,achievements,ad_not_loaded,ad #50
+2026-12-20 00:08:29,10,round_end,system,done,"{""round"": 10, ""started_at"": ""2026-12-19 22:59:30"", ""ended_at"": ""2026-12-20 00:08:29"", ""ad_entries"": 50, ""revive_success"": 1, ""revive_early_blocked_ok"": 1, ""ad_failed_to_open"": 2, ""main_flows"": 20, ""native_ads_tested"": 50}"
+2026-12-20 00:08:29,10,round_rest,system,sleeping,resting 733s (12.2 min) before round 11
+2026-12-20 00:20:45,11,round_start,system,start,round 11/11
+2026-12-20 00:21:27,11,rewarded_setup,level3,failed,could_not_trigger_failure
+2026-12-20 00:21:32,11,main_flow,board,ok,flow #1
+2026-12-20 00:21:47,11,native_ad,collection,ad_not_loaded,ad #1
+2026-12-20 00:23:02,11,native_ad_enter,achievements,entered,ad #2 | 深夜还在画图？交给智径AI，几分钟出图 | in_wechat_ad_page | dwell=36s
+2026-12-20 00:24:10,11,native_ad_return,achievements,returned_ok,ad #2
+2026-12-20 00:24:15,11,main_flow,board,ok,flow #2
+2026-12-20 00:24:33,11,native_ad_enter,achievements,entered,ad #3 | 买对了！这里的日安裤/安睡裤淘淘... | in_wechat_ad_page | dwell=39s
+2026-12-20 00:25:43,11,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 00:26:02,11,native_ad_enter,achievements,entered,ad #4 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=51s
+2026-12-20 00:27:26,11,native_ad_return,achievements,returned_ok,ad #4
+2026-12-20 00:27:44,11,native_ad_enter,achievements,entered,"ad #5 | AI编程用天翼云Token Plan,固定额... | in_wechat_ad_page | dwell=24s"
+2026-12-20 00:28:40,11,native_ad_return,achievements,returned_ok,ad #5
+2026-12-20 00:28:44,11,main_flow,board,ok,flow #3
+2026-12-20 00:29:05,11,native_ad_enter,achievements,entered,"ad #6 | 玩快手极速版，看视频赚金币，提... | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=33s"
+2026-12-20 00:30:06,11,native_ad_return,achievements,returned_ok,ad #6
+2026-12-20 00:30:23,11,native_ad_enter,achievements,entered,ad #7 | 生活厨电难题，食神助手帮你轻松解决！ | in_wechat_ad_page | dwell=59s
+2026-12-20 00:32:08,11,native_ad_return,achievements,returned_ok,ad #7
+2026-12-20 00:32:11,11,main_flow,board,ok,flow #4
+2026-12-20 00:32:29,11,native_ad_enter,achievements,entered,ad #8 | 输入科研内容，几分钟生成专业级架构图 | in_wechat_ad_page | dwell=32s
+2026-12-20 00:33:31,11,native_ad_return,achievements,returned_ok,ad #8
+2026-12-20 00:33:49,11,native_ad_enter,achievements,entered,ad #9 | 都说玩游戏约会靠谱，那你还在等什么？赶快加入TT语音吧！ | in_wechat_ad_page | dwell=27s
+2026-12-20 00:34:47,11,native_ad_return,achievements,returned_ok,ad #9
+2026-12-20 00:35:04,11,native_ad_enter,collection,entered,ad #10 | 买对了！这里的日安裤/安睡裤淘淘氧棉... | in_wechat_ad_page | dwell=54s
+2026-12-20 00:36:22,11,native_ad_return,collection,returned_ok,ad #10
+2026-12-20 00:36:27,11,main_flow,board,ok,flow #5
+2026-12-20 00:36:45,11,native_ad_enter,achievements,entered,ad #11 | 终于不再是孤单一人啦，甜甜的恋爱是我在谈！ | in_wechat_ad_page | dwell=25s
+2026-12-20 00:37:34,11,native_ad_return,achievements,returned_ok,ad #11
+2026-12-20 00:37:51,11,native_ad_enter,achievements,entered,ad #12 | 买对了！这里的按摩椅奥佳华（OGAWA... | in_wechat_ad_page | dwell=47s
+2026-12-20 00:39:09,11,native_ad_return,achievements,returned_ok,ad #12
+2026-12-20 00:39:14,11,main_flow,board,ok,flow #6
+2026-12-20 00:39:34,11,native_ad_enter,achievements,entered,ad #13 | 新人0.01元购，包邮! | in_wechat_ad_page | dwell=20s
+2026-12-20 00:40:25,11,native_ad_return,achievements,returned_ok,ad #13
+2026-12-20 00:40:44,11,native_ad_enter,collection,entered,ad #14 | 不用在意跑调，麦交给我，烦恼全随歌声飞走 | in_wechat_ad_page | dwell=58s
+2026-12-20 00:42:04,11,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 00:42:22,11,native_ad_enter,collection,entered,"ad #15 | 玩快手极速版，看视频赚金币，提现添点零花 | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=45s"
+2026-12-20 00:43:27,11,native_ad_return,collection,returned_ok,ad #15
+2026-12-20 00:43:32,11,main_flow,board,ok,flow #7
+2026-12-20 00:43:49,11,native_ad_enter,collection,entered,ad #16 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=39s
+2026-12-20 00:44:51,11,native_ad_return,collection,returned_ok,ad #16
+2026-12-20 00:45:08,11,native_ad_enter,collection,entered,ad #17 | 什么时候想靠一靠了，我一直都在 #TT... | in_wechat_ad_page | dwell=21s
+2026-12-20 00:45:51,11,native_ad_return,collection,returned_ok,ad #17
+2026-12-20 00:45:56,11,main_flow,board,ok,flow #8
+2026-12-20 00:46:13,11,native_ad_enter,collection,entered,ad #18 | 意外获得读心术，渣男绿茶心机全... | in_wechat_ad_page | dwell=59s
+2026-12-20 00:48:07,11,native_ad_return,collection,returned_ok,ad #18
+2026-12-20 00:48:26,11,native_ad_enter,achievements,entered,ad #19 | 让算力“冷静到底”—维谛技术(Vertiv)液冷全生... | in_wechat_ad_page | dwell=20s
+2026-12-20 00:49:18,11,native_ad_return,achievements,returned_ok,ad #19
+2026-12-20 00:49:36,11,native_ad_enter,collection,entered,ad #20 | 仅0.01元起，开始抢购啦！ | in_wechat_ad_page | dwell=59s
+2026-12-20 00:50:59,11,native_ad_return,collection,returned_ok,ad #20
+2026-12-20 00:51:04,11,main_flow,board,ok,flow #9
+2026-12-20 00:51:21,11,native_ad_enter,collection,entered,ad #21 | 连续碳纤维3D打印，900MPa高强度，可... | in_wechat_ad_page | dwell=47s
+2026-12-20 00:52:32,11,native_ad_return,collection,returned_ok,ad #21
+2026-12-20 00:52:50,11,native_ad_enter,collection,entered,ad #22 | 点一点果冻，送它们回到同色的小屋 | in_wechat_ad_page | dwell=58s
+2026-12-20 00:54:11,11,native_ad_return,collection,returned_ok,ad #22
+2026-12-20 00:54:17,11,main_flow,board,ok,flow #10
+2026-12-20 00:54:34,11,native_ad_enter,collection,entered,ad #23 | 这游戏没你想的那么简单 | in_wechat_ad_page | dwell=40s
+2026-12-20 00:55:37,11,native_ad_return,collection,returned_ok,ad #23
+2026-12-20 00:55:55,11,native_ad_enter,collection,entered,ad #24 | 【太划算了】忍不住下了好几单[抓狂] 比... | in_wechat_ad_page | dwell=35s
+2026-12-20 00:56:54,11,native_ad_return,collection,returned_ok,ad #24
+2026-12-20 00:57:11,11,native_ad_enter,collection,entered,ad #25 | 【太划算了】忍不住下了好几单[抓狂]... | in_wechat_ad_page | dwell=50s
+2026-12-20 00:58:26,11,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 00:58:31,11,main_flow,board,ok,flow #11
+2026-12-20 00:58:49,11,native_ad_enter,achievements,entered,ad #26 | 这里的短剧超好看，越看越爱看 | in_wechat_ad_page | dwell=49s
+2026-12-20 01:00:35,11,native_ad_return,achievements,returned_ok,ad #26
+2026-12-20 01:00:53,11,native_ad_enter,collection,entered,ad #27 | 日系潮牌时尚买手店 | in_wechat_ad_page | dwell=31s
+2026-12-20 01:01:47,11,native_ad_return,collection,returned_ok,ad #27
+2026-12-20 01:01:51,11,main_flow,board,ok,flow #12
+2026-12-20 01:02:10,11,native_ad_enter,achievements,entered,ad #28 | 房屋出租直租，个人房源无中介费... | in_wechat_ad_page | dwell=54s
+2026-12-20 01:04:05,11,native_ad_return,achievements,returned_ok,ad #28
+2026-12-20 01:04:25,11,native_ad_enter,collection,entered,"ad #29 | 新用户登录快手，领红包！ | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=26s"
+2026-12-20 01:05:11,11,native_ad_return,collection,returned_ok,ad #29
+2026-12-20 01:05:28,11,native_ad_enter,collection,entered,ad #30 | 这游戏没你想的那么简单 | in_wechat_ad_page | dwell=55s
+2026-12-20 01:06:46,11,native_ad_return,collection,returned_ok,ad #30
+2026-12-20 01:06:51,11,main_flow,board,ok,flow #13
+2026-12-20 01:07:09,11,native_ad_enter,collection,entered,ad #31 | 告诉长剧，我回不去了，这漫剧也... | in_wechat_ad_page | dwell=59s
+2026-12-20 01:09:04,11,native_ad_return,collection,returned_ok,ad #31
+2026-12-20 01:09:24,11,native_ad_enter,achievements,entered,"ad #32 | 企业AI应用落地,选天翼云Token Plan,按... | in_wechat_ad_page | dwell=56s"
+2026-12-20 01:10:51,11,native_ad_return,achievements,returned_ok,ad #32
+2026-12-20 01:10:57,11,main_flow,board,ok,flow #14
+2026-12-20 01:11:14,11,native_ad_enter,collection,entered,ad #33 | 【太划算了】忍不住下了好几单[抓狂]... | in_wechat_ad_page | dwell=22s
+2026-12-20 01:12:00,11,native_ad_return,collection,returned_ok,ad #33
+2026-12-20 01:12:18,11,native_ad_enter,achievements,entered,ad #34 | 告诉长剧，我回不去了，这漫剧也... | in_wechat_ad_page | dwell=37s
+2026-12-20 01:13:51,11,native_ad_return,achievements,returned_ok,ad #34
+2026-12-20 01:14:09,11,native_ad_enter,collection,entered,ad #35 | 全家出行好伙伴 安全又靠谱 一键查询新... | in_wechat_ad_page | dwell=50s
+2026-12-20 01:15:23,11,native_ad_return,collection,returned_ok,ad #35
+2026-12-20 01:15:27,11,main_flow,board,ok,flow #15
+2026-12-20 01:15:47,11,native_ad_enter,achievements,entered,ad #36 | 漫剧荒？不存在的！红果短剧超多热门资源，你想看的这里都有！ | in_wechat_ad_page | dwell=42s
+2026-12-20 01:17:28,11,native_ad_return,achievements,returned_ok,ad #36
+2026-12-20 01:17:46,11,native_ad_enter,achievements,entered,ad #37 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=25s
+2026-12-20 01:18:43,11,native_ad_return,achievements,returned_ok,ad #37
+2026-12-20 01:18:48,11,main_flow,board,ok,flow #16
+2026-12-20 01:19:04,11,native_ad_enter,collection,entered,ad #38 | 这游戏没你想的那么简单 | in_wechat_ad_page | dwell=50s
+2026-12-20 01:20:18,11,native_ad_return,collection,returned_ok,ad #38
+2026-12-20 01:20:35,11,native_ad_enter,collection,entered,ad #39 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=49s
+2026-12-20 01:21:48,11,native_ad_return,collection,returned_ok,ad #39
+2026-12-20 01:22:07,11,native_ad_enter,collection,entered,"ad #40 | 玩快手极速版，看视频赚金币，提... | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=35s"
+2026-12-20 01:23:03,11,native_ad_return,collection,returned_ok,ad #40
+2026-12-20 01:23:07,11,main_flow,board,ok,flow #17
+2026-12-20 01:23:26,11,native_ad_enter,achievements,entered,ad #41 | 不用在意跑调，麦交给我，烦恼全随歌声飞走 | in_wechat_ad_page | dwell=34s
+2026-12-20 01:24:31,11,native_ad_return,achievements,returned_ok,ad #41
+2026-12-20 01:24:48,11,native_ad_enter,collection,entered,ad #42 | 买对了！这里的广告机互视达（HU... | in_wechat_ad_page | dwell=45s
+2026-12-20 01:25:57,11,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 01:26:02,11,main_flow,board,ok,flow #18
+2026-12-20 01:26:21,11,native_ad_enter,achievements,entered,ad #43 | 用于治疗手癣，体癣，足癣，花斑癣，过敏性皮炎，痤疮 | in_wechat_ad_page | dwell=58s
+2026-12-20 01:27:52,11,native_ad_return,achievements,returned_ok,ad #43
+2026-12-20 01:28:10,11,native_ad_enter,achievements,entered,ad #44 | 女饲养员躺老虎怀中睡觉，不料老虎睡醒当场翻脸，镜头拍下全过... | in_wechat_ad_page | dwell=59s
+2026-12-20 01:30:04,11,native_ad_return,achievements,returned_ok,ad #44
+2026-12-20 01:30:21,11,native_ad_enter,collection,entered,ad #45 | 这游戏没你想的那么简单 | in_wechat_ad_page | dwell=36s
+2026-12-20 01:31:21,11,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 01:31:25,11,main_flow,board,ok,flow #19
+2026-12-20 01:31:46,11,native_ad_enter,achievements,entered,"ad #46 | 新用户登录快手，领红包！ | external_app:com.huawei.hmsapp.appgallery,com.ohos.sceneboard | dwell=29s"
+2026-12-20 01:32:43,11,native_ad_return,achievements,returned_ok,ad #46
+2026-12-20 01:33:01,11,native_ad_enter,collection,entered,ad #47 | 实打实的好物 [机智] 入手比日常划算不少！ | in_wechat_ad_page | dwell=51s
+2026-12-20 01:34:17,11,native_ad_return,collection,returned_ok,ad #47
+2026-12-20 01:34:20,11,main_flow,board,ok,flow #20
+2026-12-20 01:34:38,11,native_ad_enter,collection,entered,ad #48 | 不用在意跑调，麦交给我，烦恼全随歌声飞走 | in_wechat_ad_page | dwell=43s
+2026-12-20 01:35:45,11,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 01:36:04,11,native_ad_enter,achievements,entered,ad #49 | 有本事来鸿蒙版试一试[机智] | in_wechat_ad_page | dwell=34s
+2026-12-20 01:37:09,11,native_ad_return,achievements,returned_ok,ad #49
+2026-12-20 01:37:27,11,native_ad_enter,collection,entered,ad #50 | 声控进，你喜欢的声音都有，轻松... | in_wechat_ad_page | dwell=40s
+2026-12-20 01:38:30,11,native_ad_return,collection,returned_ok,ad #50
+2026-12-20 01:38:30,11,round_end,system,done,"{""round"": 11, ""started_at"": ""2026-12-20 00:20:42"", ""ended_at"": ""2026-12-20 01:38:30"", ""ad_entries"": 49, ""revive_success"": 0, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 1, ""main_flows"": 20, ""native_ads_tested"": 50}"
+2026-12-20 09:00:04,12,round_start,system,start,round 12/19
+2026-12-20 09:00:30,12,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 09:01:20,12,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 09:02:08,12,rewarded_early,level3,failed,could_not_trigger_failure
+2026-12-20 09:02:19,12,main_flow,board,ok,flow #1
+2026-12-20 09:02:38,12,native_ad_enter,achievements,entered,ad #1 | 久违的爽感，第一章就看进去了 | in_wechat_ad_page | dwell=32s
+2026-12-20 09:04:05,12,native_ad_return,achievements,returned_ok,ad #1
+2026-12-20 09:04:25,12,native_ad_enter,achievements,entered,ad #2 | 各位老板们！快递月结选京东快递，VIP服务... | in_wechat_ad_page | dwell=60s
+2026-12-20 09:05:58,12,native_ad_return,achievements,returned_ok,ad #2
+2026-12-20 09:06:03,12,main_flow,board,ok,flow #2
+2026-12-20 09:06:21,12,native_ad_enter,achievements,entered,ad #3 | 配备主播、场控及复盘团队，面向资质齐全企业洽谈合作 | in_wechat_ad_page | dwell=39s
+2026-12-20 09:07:33,12,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 09:07:51,12,native_ad_enter,collection,entered,ad #4 | 家用新选择 好看又舒适 奇瑞风云T9L一键查询低价！ | in_wechat_ad_page | dwell=37s
+2026-12-20 09:08:52,12,native_ad_return,collection,returned_ok,ad #4
+2026-12-20 09:09:10,12,native_ad_enter,achievements,entered,ad #5 | 终于找到免费短剧了，内容超好看... | in_wechat_ad_page | dwell=54s
+2026-12-20 09:11:01,12,native_ad_return,achievements,returned_ok,ad #5
+2026-12-20 09:11:05,12,main_flow,board,ok,flow #3
+2026-12-20 09:11:21,12,native_ad_enter,collection,entered,ad #6 | 嫁给傻了三年的男人，一月竟怀孕!... | in_wechat_ad_page | dwell=34s
+2026-12-20 09:12:53,12,native_ad_return,collection,returned_ok,ad #6
+2026-12-20 09:13:11,12,native_ad_enter,achievements,entered,ad #7 | 上午离婚，下午带新欢去买别墅，... | in_wechat_ad_page | dwell=57s
+2026-12-20 09:15:05,12,native_ad_return,achievements,returned_ok,ad #7
+2026-12-20 09:15:11,12,main_flow,board,ok,flow #4
+2026-12-20 09:15:29,12,native_ad_enter,achievements,entered,ad #8 | 休闲解压又好玩！ | in_wechat_ad_page | dwell=24s
+2026-12-20 09:16:25,12,native_ad_return,achievements,returned_ok,ad #8
+2026-12-20 09:16:42,12,native_ad_enter,collection,entered,ad #9 | 我男朋友已经过了66关，谁能超过他？ | in_wechat_ad_page | dwell=42s
+2026-12-20 09:18:20,12,native_ad_return,collection,returned_ok,ad #9
+2026-12-20 09:18:38,12,native_ad_enter,collection,entered,ad #10 | 家用新选择 好看又舒适 奇瑞风云T9L一键查询低价！ | in_wechat_ad_page | dwell=23s
+2026-12-20 09:19:25,12,native_ad_return,collection,returned_ok,ad #10
+2026-12-20 09:19:30,12,main_flow,board,ok,flow #5
+2026-12-20 09:19:48,12,native_ad_enter,collection,entered,ad #11 | 有本事来鸿蒙版试一试[机智] | in_wechat_ad_page | dwell=58s
+2026-12-20 09:21:08,12,native_ad_return,collection,returned_ok,ad #11
+2026-12-20 09:21:26,12,native_ad_enter,achievements,entered,ad #12 | 挖到宝了！这种良心好剧，我不允许还... | in_wechat_ad_page | dwell=36s
+2026-12-20 09:23:37,12,native_ad_return,achievements,return_warn,ad #12
+2026-12-20 09:25:17,12,main_flow,board,warn,could_not_confirm_board
+2026-12-20 09:26:33,12,native_ad,achievements,page_open_failed,ad #13
+2026-12-20 09:27:21,12,native_ad_enter,collection,entered,ad #14 | 给自己做个面部清洁，这关能玩一整天 | in_wechat_ad_page | dwell=26s
+2026-12-20 09:28:12,12,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 09:28:29,12,native_ad_enter,collection,entered,ad #15 | 用明星同款，涂1936圣罗兰，绘就自信... | in_wechat_ad_page | dwell=48s
+2026-12-20 09:29:37,12,native_ad_return,collection,returned_ok,ad #15
+2026-12-20 09:29:41,12,main_flow,board,ok,flow #7
+2026-12-20 09:29:56,12,native_ad_enter,collection,entered,ad #16 | 意外获得读心术，渣男绿茶心机全... | in_wechat_ad_page | dwell=40s
+2026-12-20 09:31:26,12,native_ad_return,collection,returned_ok,ad #16
+2026-12-20 09:31:55,12,native_ad_enter,achievements,ad_failed_to_open,ad #17 | 蹲厕所别玩，脚都麻了[偷笑] | click_did_not_leave_page
+2026-12-20 09:32:03,12,main_flow,board,ok,flow #8
+2026-12-20 09:32:19,12,native_ad,achievements,ad_not_loaded,ad #18
+2026-12-20 09:33:01,12,native_ad_enter,achievements,entered,ad #19 | 三年了，1个孩子都没生！她含泪离婚，发张全家福，前夫全家吓... | in_wechat_ad_page | dwell=20s
+2026-12-20 09:34:10,12,native_ad_return,achievements,returned_ok,ad #19
+2026-12-20 09:34:29,12,native_ad_enter,achievements,entered,ad #20 | 萌宝被卷入朝廷党争，如何明哲保身？ | in_wechat_ad_page | dwell=27s
+2026-12-20 09:35:46,12,native_ad_return,achievements,returned_ok,ad #20
+2026-12-20 09:35:51,12,main_flow,board,ok,flow #9
+2026-12-20 09:36:08,12,native_ad_enter,achievements,entered,ad #21 | 人头马V.S.O.P「吉祥如邑」新年限量版礼盒，百年经典 焕新迎 | in_wechat_ad_page | dwell=21s
+2026-12-20 09:36:56,12,native_ad_return,achievements,returned_ok,ad #21
+2026-12-20 09:37:13,12,native_ad_enter,achievements,entered,ad #22 | 【太划算了】忍不住下了好几单[抓狂]... | in_wechat_ad_page | dwell=57s
+2026-12-20 09:38:37,12,native_ad_return,achievements,returned_ok,ad #22
+2026-12-20 09:38:42,12,main_flow,board,ok,flow #10
+2026-12-20 09:38:58,12,native_ad_enter,collection,entered,ad #23 | 让算力“冷静到底”—维谛技术(Vertiv)液冷全生... | in_wechat_ad_page | dwell=59s
+2026-12-20 09:40:17,12,native_ad_return,collection,returned_ok,ad #23
+2026-12-20 09:40:34,12,native_ad_enter,achievements,entered,ad #24 | 休闲种地玩腻了？墙外猎犬逼近，黑夜... | in_wechat_ad_page | dwell=47s
+2026-12-20 09:41:47,12,native_ad_return,achievements,returned_ok,ad #24
+2026-12-20 09:42:03,12,native_ad_enter,collection,entered,ad #25 | 谁懂，这游戏贼好玩！ | in_wechat_ad_page | dwell=48s
+2026-12-20 09:43:10,12,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 09:43:15,12,main_flow,board,ok,flow #11
+2026-12-20 09:43:34,12,native_ad_enter,achievements,entered,ad #26 | 手机OPPO简直神仙价！今日超美丽价格到手... | in_wechat_ad_page | dwell=50s
+2026-12-20 09:44:50,12,native_ad_return,achievements,returned_ok,ad #26
+2026-12-20 09:45:07,12,native_ad_enter,collection,entered,ad #27 | 租房不贵，房源多，个人房源免中... | in_wechat_ad_page | dwell=57s
+2026-12-20 09:46:22,12,native_ad_return,collection,returned_ok,ad #27
+2026-12-20 09:46:28,12,main_flow,board,ok,flow #12
+2026-12-20 09:46:44,12,native_ad_enter,collection,entered,ad #28 | 房屋出租直租，个人房源无中介费... | in_wechat_ad_page | dwell=40s
+2026-12-20 09:48:06,12,native_ad_return,collection,returned_ok,ad #28
+2026-12-20 09:48:23,12,native_ad_enter,collection,entered,ad #29 | 降的太狠了！德国进口锂电锯，单手操作高速锯切！高效省力伐木... | in_wechat_ad_page | dwell=24s
+2026-12-20 09:49:06,12,native_ad_return,collection,returned_ok,ad #29
+2026-12-20 09:49:23,12,native_ad_enter,achievements,entered,ad #30 | 自有成熟直播执行团队，面向品牌工厂企业洽谈合作 | in_wechat_ad_page | dwell=49s
+2026-12-20 09:50:38,12,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 09:50:42,12,main_flow,board,ok,flow #13
+2026-12-20 09:51:00,12,native_ad_enter,achievements,entered,ad #31 | （重点推荐）这部短剧有毒，熬夜看完，一个字爽！ | in_wechat_ad_page | dwell=40s
+2026-12-20 09:52:29,12,native_ad_return,achievements,returned_ok,ad #31
+2026-12-20 09:52:46,12,native_ad_enter,achievements,entered,ad #32 | 人头马V.S.O.P「吉祥如邑」新年限量版... | in_wechat_ad_page | dwell=41s
+2026-12-20 09:53:54,12,native_ad_return,achievements,returned_ok,ad #32
+2026-12-20 09:53:57,12,main_flow,board,ok,flow #14
+2026-12-20 09:54:14,12,native_ad_enter,achievements,entered,ad #33 | 女饲养员躺老虎怀中睡觉，不料老虎睡醒当场翻脸，镜头拍下全过... | in_wechat_ad_page | dwell=51s
+2026-12-20 09:55:55,12,native_ad_return,achievements,returned_ok,ad #33
+2026-12-20 09:56:11,12,native_ad_enter,collection,entered,ad #34 | 全场1分钱抢好物！京东爆款，速抢！ | in_wechat_ad_page | dwell=32s
+2026-12-20 09:57:02,12,native_ad_return,collection,returned_ok,ad #34
+2026-12-20 09:57:21,12,native_ad_enter,achievements,entered,ad #35 | 都市潮玩 就选领克 新车一键查询底价！ | in_wechat_ad_page | dwell=49s
+2026-12-20 09:58:37,12,native_ad_return,achievements,returned_ok,ad #35
+2026-12-20 09:58:40,12,main_flow,board,ok,flow #15
+2026-12-20 09:58:58,12,native_ad_enter,achievements,entered,ad #36 | 太惊喜啦🤩被现在好物的诚意狠狠拿捏住！ | in_wechat_ad_page | dwell=36s
+2026-12-20 09:59:59,12,native_ad_return,achievements,returned_ok,ad #36
+2026-12-20 10:00:17,12,native_ad_enter,achievements,entered,ad #37 | 对方反复拖延不给款，您知道该怎么妥善应... | in_wechat_ad_page | dwell=46s
+2026-12-20 10:01:28,12,native_ad_return,achievements,returned_ok,ad #37
+2026-12-20 10:01:31,12,main_flow,board,ok,flow #16
+2026-12-20 10:01:48,12,native_ad_enter,collection,entered,"ad #38 | 企业AI应用落地,选天翼云Token Pla... | in_wechat_ad_page | dwell=23s"
+2026-12-20 10:02:30,12,native_ad_return,collection,returned_ok,ad #38
+2026-12-20 10:02:46,12,native_ad_enter,collection,entered,ad #39 | 各位老板们！快递月结选京东快递，VIP服务... | in_wechat_ad_page | dwell=40s
+2026-12-20 10:03:46,12,native_ad_return,collection,returned_ok,ad #39
+2026-12-20 10:04:03,12,native_ad_enter,achievements,entered,ad #40 | 担心八段锦动作难记，这套零基础课每天跟练十五分钟 | in_wechat_ad_page | dwell=52s
+2026-12-20 10:05:21,12,native_ad_return,achievements,returned_ok,ad #40
+2026-12-20 10:05:26,12,main_flow,board,ok,flow #17
+2026-12-20 10:05:44,12,native_ad_enter,achievements,entered,ad #41 | 白开水加它，花小钱办大事，大肚子，水桶腰，大粗腿，专业控脂... | in_wechat_ad_page | dwell=29s
+2026-12-20 10:06:53,12,native_ad_return,achievements,returned_ok,ad #41
+2026-12-20 10:07:09,12,native_ad_enter,collection,entered,ad #42 | 中老年人长期关节痛，腰椎疼痛不舒服连带着腿疼？牢记这个方法 | in_wechat_ad_page | dwell=50s
+2026-12-20 10:08:18,12,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 10:08:23,12,main_flow,board,ok,flow #18
+2026-12-20 10:08:40,12,native_ad_enter,collection,entered,ad #43 | 花小钱，办大事！肾精不足，就认准六味地黄胶囊 | in_wechat_ad_page | dwell=40s
+2026-12-20 10:09:40,12,native_ad_return,collection,returned_ok,ad #43
+2026-12-20 10:09:58,12,native_ad_enter,achievements,entered,ad #44 | 人头马V.S.O.P「吉祥如邑」新年限量版礼盒，百年经典 焕新迎 | in_wechat_ad_page | dwell=36s
+2026-12-20 10:11:00,12,native_ad_return,achievements,returned_ok,ad #44
+2026-12-20 10:11:17,12,native_ad_enter,collection,entered,ad #45 | 肾虚早期不调理，你是在等花大钱？补肾赶早不赶晚 | in_wechat_ad_page | dwell=29s
+2026-12-20 10:12:04,12,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 10:12:08,12,main_flow,board,ok,flow #19
+2026-12-20 10:12:26,12,native_ad_enter,achievements,entered,ad #46 | 前列腺问题厂家活动开始了！快来试试这个新方法！ | in_wechat_ad_page | dwell=27s
+2026-12-20 10:13:18,12,native_ad_return,achievements,returned_ok,ad #46
+2026-12-20 10:13:37,12,native_ad_enter,achievements,entered,ad #47 | 6大提柔软亲肤母婴可用超大提原生木浆悬挂式抽纸 | in_wechat_ad_page | dwell=36s
+2026-12-20 10:14:39,12,native_ad_return,achievements,returned_ok,ad #47
+2026-12-20 10:14:44,12,main_flow,board,ok,flow #20
+2026-12-20 10:15:03,12,native_ad_enter,achievements,entered,ad #48 | 用于治疗手癣，体癣，足癣，花斑癣，过敏性皮炎，痤疮 | in_wechat_ad_page | dwell=35s
+2026-12-20 10:16:04,12,native_ad_return,achievements,returned_ok,ad #48
+2026-12-20 10:16:20,12,native_ad_enter,collection,entered,ad #49 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=50s
+2026-12-20 10:17:30,12,native_ad_return,collection,returned_ok,ad #49
+2026-12-20 10:17:48,12,native_ad_enter,achievements,entered,ad #50 | 人头马V.S.O.P「吉祥如邑」新年限... | in_wechat_ad_page | dwell=44s
+2026-12-20 10:19:00,12,native_ad_return,achievements,returned_ok,ad #50
+2026-12-20 10:19:00,12,round_end,system,done,"{""round"": 12, ""started_at"": ""2026-12-20 09:00:01"", ""ended_at"": ""2026-12-20 10:19:00"", ""ad_entries"": 48, ""revive_success"": 1, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 3, ""main_flows"": 19, ""native_ads_tested"": 50}"
+2026-12-20 10:19:00,12,round_rest,system,sleeping,resting 142s (2.4 min) before round 13
+2026-12-20 10:21:25,13,round_start,system,start,round 13/19
+2026-12-20 10:22:02,13,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 10:22:47,13,rewarded_full,level3,ad_failed_to_open,video_player_not_detected
+2026-12-20 10:23:11,13,rewarded_early,level3,no_revive_ok,closed_early_stayed_on_failure_modal
+2026-12-20 10:23:24,13,main_flow,board,ok,flow #1
+2026-12-20 10:23:43,13,native_ad_enter,achievements,entered,ad #1 | 花小钱，办大事！肾精不足，就认准六味地黄胶囊 | in_wechat_ad_page | dwell=39s
+2026-12-20 10:24:48,13,native_ad_return,achievements,returned_ok,ad #1
+2026-12-20 10:25:04,13,native_ad_enter,collection,entered,ad #2 | 英氏礼盒装玩具多样，锻炼抓握，促进宝宝视听觉触觉全面成长 | in_wechat_ad_page | dwell=25s
+2026-12-20 10:25:49,13,native_ad_return,collection,returned_ok,ad #2
+2026-12-20 10:25:52,13,main_flow,board,ok,flow #2
+2026-12-20 10:26:10,13,native_ad_enter,achievements,entered,ad #3 | 人头马V.S.O.P「吉祥如邑」新年限量版礼盒，百年经典 焕新迎 | in_wechat_ad_page | dwell=54s
+2026-12-20 10:27:30,13,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 10:27:48,13,native_ad_enter,achievements,entered,ad #4 | 呼叫哥哥！！53°酱酒，贵州国宾酒一箱6瓶，每瓶500ml，才这 | in_wechat_ad_page | dwell=20s
+2026-12-20 10:29:05,13,native_ad_return,achievements,returned_ok,ad #4
+2026-12-20 10:29:21,13,native_ad_enter,collection,entered,ad #5 | 上传一张照片，就可以让自拍动起来，赶快体验 | in_wechat_ad_page | dwell=51s
+2026-12-20 10:30:31,13,native_ad_return,collection,returned_ok,ad #5
+2026-12-20 10:30:35,13,main_flow,board,ok,flow #3
+2026-12-20 10:30:51,13,native_ad_enter,collection,entered,ad #6 | （高质量短篇虐文）从未质疑过真... | in_wechat_ad_page | dwell=37s
+2026-12-20 10:32:18,13,native_ad_return,collection,returned_ok,ad #6
+2026-12-20 10:32:33,13,native_ad_enter,collection,entered,ad #7 | 三校通用体验课，带孩子试听书画课 | in_wechat_ad_page | dwell=31s
+2026-12-20 10:33:23,13,native_ad_return,collection,returned_ok,ad #7
+2026-12-20 10:33:26,13,main_flow,board,ok,flow #4
+2026-12-20 10:33:43,13,native_ad_enter,collection,entered,ad #8 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=60s
+2026-12-20 10:35:02,13,native_ad_return,collection,returned_ok,ad #8
+2026-12-20 10:35:19,13,native_ad_enter,collection,entered,ad #9 | 人头马V.S.O.P「吉祥如邑」新年限... | in_wechat_ad_page | dwell=48s
+2026-12-20 10:36:27,13,native_ad_return,collection,returned_ok,ad #9
+2026-12-20 10:36:45,13,native_ad_enter,achievements,entered,ad #10 | 年纪大了体态松垮，在家跟视频练15分钟中老年瑜伽 | in_wechat_ad_page | dwell=38s
+2026-12-20 10:37:50,13,native_ad_return,achievements,returned_ok,ad #10
+2026-12-20 10:37:54,13,main_flow,board,ok,flow #5
+2026-12-20 10:38:10,13,native_ad_enter,collection,entered,ad #11 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=43s
+2026-12-20 10:39:13,13,native_ad_return,collection,returned_ok,ad #11
+2026-12-20 10:39:30,13,native_ad_enter,collection,entered,ad #12 | 都市潮玩 就选领克 新车一键查询底价！ | in_wechat_ad_page | dwell=32s
+2026-12-20 10:40:21,13,native_ad_return,collection,returned_ok,ad #12
+2026-12-20 10:40:25,13,main_flow,board,ok,flow #6
+2026-12-20 10:40:43,13,native_ad_enter,achievements,entered,ad #13 | 组队开黑、K歌交友，TT语音陪你畅享社交新玩法！ | in_wechat_ad_page | dwell=22s
+2026-12-20 10:41:31,13,native_ad_return,achievements,returned_ok,ad #13
+2026-12-20 10:41:48,13,native_ad_enter,collection,entered,ad #14 | 这研磨机太牛了！1键研磨，出粉快，五谷杂粮都能打！不细包退... | in_wechat_ad_page | dwell=57s
+2026-12-20 10:43:04,13,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 10:43:21,13,native_ad_enter,collection,entered,ad #15 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=43s
+2026-12-20 10:44:24,13,native_ad_return,collection,returned_ok,ad #15
+2026-12-20 10:44:28,13,main_flow,board,ok,flow #7
+2026-12-20 10:44:46,13,native_ad_enter,achievements,entered,ad #16 | 各位老板们！快递月结选京东快递，VIP服务... | in_wechat_ad_page | dwell=35s
+2026-12-20 10:45:47,13,native_ad_return,achievements,returned_ok,ad #16
+2026-12-20 10:46:05,13,native_ad_enter,achievements,entered,ad #17 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=56s
+2026-12-20 10:47:27,13,native_ad_return,achievements,returned_ok,ad #17
+2026-12-20 10:47:32,13,main_flow,board,ok,flow #8
+2026-12-20 10:47:50,13,native_ad_enter,achievements,entered,"ad #18 | 每天一包GNC男士营养包,科学营养好吸收,激活身体每日状态 | in_wechat_ad_page | dwell=20s"
+2026-12-20 10:48:36,13,native_ad_return,achievements,returned_ok,ad #18
+2026-12-20 10:48:54,13,native_ad_enter,achievements,entered,ad #19 | 有本事来鸿蒙版试一试[机智] | in_wechat_ad_page | dwell=32s
+2026-12-20 10:49:52,13,native_ad_return,achievements,returned_ok,ad #19
+2026-12-20 10:50:10,13,native_ad_enter,achievements,entered,ad #20 | 【太划算了】忍不住下了好几单[抓狂]... | in_wechat_ad_page | dwell=20s
+2026-12-20 10:50:55,13,native_ad_return,achievements,returned_ok,ad #20
+2026-12-20 10:51:00,13,main_flow,board,ok,flow #9
+2026-12-20 10:51:18,13,native_ad_enter,achievements,entered,ad #21 | 杭州加工中心厂家立式CNC加工中心855数控铣床精密数控加工设. | in_wechat_ad_page | dwell=43s
+2026-12-20 10:52:26,13,native_ad_return,achievements,returned_ok,ad #21
+2026-12-20 10:52:44,13,native_ad_enter,achievements,entered,ad #22 | 不用在意跑调，麦交给我，烦恼全随歌声飞走 | in_wechat_ad_page | dwell=22s
+2026-12-20 10:53:32,13,native_ad_return,achievements,returned_ok,ad #22
+2026-12-20 10:53:37,13,main_flow,board,ok,flow #10
+2026-12-20 10:53:56,13,native_ad_enter,achievements,entered,ad #23 | 家有金钻，发财不难！大叶金钻盆栽，四季常绿，吸除异味！ | in_wechat_ad_page | dwell=59s
+2026-12-20 10:55:00,13,native_ad_return,achievements,returned_ok,ad #23
+2026-12-20 10:55:18,13,native_ad,achievements,ad_not_loaded,ad #24
+2026-12-20 10:55:40,13,native_ad,collection,ad_not_loaded,ad #25
+2026-12-20 10:55:50,13,main_flow,board,ok,flow #11
+2026-12-20 10:56:06,13,native_ad,collection,ad_not_loaded,ad #26
+2026-12-20 10:56:30,13,native_ad,achievements,ad_not_loaded,ad #27
+2026-12-20 10:56:40,13,main_flow,board,ok,flow #12
+2026-12-20 10:56:57,13,native_ad,achievements,ad_not_loaded,ad #28
+2026-12-20 10:57:41,13,native_ad_enter,achievements,entered,ad #29 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=29s
+2026-12-20 10:58:36,13,native_ad_return,achievements,returned_ok,ad #29
+2026-12-20 10:58:54,13,native_ad_enter,achievements,entered,ad #30 | 1688：通通批发价，电话直连厂家... | in_wechat_ad_page | dwell=47s
+2026-12-20 11:00:07,13,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 11:00:12,13,main_flow,board,ok,flow #13
+2026-12-20 11:00:28,13,native_ad_enter,collection,entered,ad #31 | 连续碳纤维3D打印，900MPa高强度，可... | in_wechat_ad_page | dwell=43s
+2026-12-20 11:01:30,13,native_ad_return,collection,returned_ok,ad #31
+2026-12-20 11:01:47,13,native_ad_enter,collection,entered,ad #32 | 五十岁后腿脚乏力，在家跟练这套中老年瑜伽课 | in_wechat_ad_page | dwell=23s
+2026-12-20 11:02:29,13,native_ad_return,collection,returned_ok,ad #32
+2026-12-20 11:02:33,13,main_flow,board,ok,flow #14
+2026-12-20 11:02:51,13,native_ad_enter,achievements,entered,ad #33 | 头晕目眩选择玉胆脑立清丸，平肝潜阳，醒脑安神。 | in_wechat_ad_page | dwell=23s
+2026-12-20 11:03:41,13,native_ad_return,achievements,returned_ok,ad #33
+2026-12-20 11:03:57,13,native_ad_enter,collection,entered,ad #34 | 北斗级导航，出行更方便 | in_wechat_ad_page | dwell=23s
+2026-12-20 11:04:39,13,native_ad_return,collection,returned_ok,ad #34
+2026-12-20 11:04:57,13,native_ad_enter,achievements,entered,ad #35 | 2027羊年即将到来，看看这副三羊开泰挂画，玄关客厅挂哪都好 | in_wechat_ad_page | dwell=42s
+2026-12-20 11:06:27,13,native_ad_return,achievements,returned_ok,ad #35
+2026-12-20 11:06:30,13,main_flow,board,ok,flow #15
+2026-12-20 11:06:49,13,native_ad_enter,collection,entered,ad #36 | 传统工艺铸就，古人的智慧 一般人不告诉他！给家中备上吧！ | in_wechat_ad_page | dwell=51s
+2026-12-20 11:07:59,13,native_ad_return,collection,returned_ok,ad #36
+2026-12-20 11:08:15,13,native_ad_enter,collection,entered,ad #37 | 呼叫哥哥！！53°酱酒，贵州国宾酒一箱6瓶，每瓶500ml，才这 | in_wechat_ad_page | dwell=42s
+2026-12-20 11:09:16,13,native_ad_return,collection,returned_ok,ad #37
+2026-12-20 11:09:20,13,main_flow,board,ok,flow #16
+2026-12-20 11:09:38,13,native_ad_enter,achievements,entered,ad #38 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=50s
+2026-12-20 11:10:54,13,native_ad_return,achievements,returned_ok,ad #38
+2026-12-20 11:11:11,13,native_ad_enter,achievements,entered,ad #39 | 人头马V.S.O.P「吉祥如邑」新年限... | in_wechat_ad_page | dwell=50s
+2026-12-20 11:12:27,13,native_ad_return,achievements,returned_ok,ad #39
+2026-12-20 11:12:44,13,native_ad_enter,collection,entered,ad #40 | 中老年想在家练瑜伽，这套课分阶段教学还有一对一指导 | in_wechat_ad_page | dwell=30s
+2026-12-20 11:13:33,13,native_ad_return,collection,returned_ok,ad #40
+2026-12-20 11:13:39,13,main_flow,board,ok,flow #17
+2026-12-20 11:13:56,13,native_ad_enter,achievements,entered,ad #41 | 人头马V.S.O.P「吉祥如邑」新年限量版... | in_wechat_ad_page | dwell=43s
+2026-12-20 11:15:05,13,native_ad_return,achievements,returned_ok,ad #41
+2026-12-20 11:15:23,13,native_ad_enter,achievements,entered,ad #42 | 万益蓝小蓝瓶，好菌直达肠道，活菌升级，全家健康选择！ | in_wechat_ad_page | dwell=28s
+2026-12-20 11:16:16,13,native_ad_return,achievements,returned_ok,ad #42
+2026-12-20 11:16:22,13,main_flow,board,ok,flow #18
+2026-12-20 11:16:38,13,native_ad_enter,collection,entered,ad #43 | 上传一张照片，就可以让自拍动起来，赶快体验 | in_wechat_ad_page | dwell=50s
+2026-12-20 11:17:47,13,native_ad_return,collection,returned_ok,ad #43
+2026-12-20 11:18:03,13,native_ad_enter,collection,entered,ad #44 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=28s
+2026-12-20 11:18:51,13,native_ad_return,collection,returned_ok,ad #44
+2026-12-20 11:19:07,13,native_ad_enter,collection,entered,ad #45 | 生活厨电难题，食神助手帮你轻松解决！ | in_wechat_ad_page | dwell=55s
+2026-12-20 11:20:44,13,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 11:20:48,13,main_flow,board,ok,flow #19
+2026-12-20 11:21:05,13,native_ad_enter,collection,entered,ad #46 | 都市潮玩 就选领克 新车一键查询底价！ | in_wechat_ad_page | dwell=37s
+2026-12-20 11:22:01,13,native_ad_return,collection,returned_ok,ad #46
+2026-12-20 11:22:19,13,native_ad_enter,achievements,entered,ad #47 | 新人0.01元购，包邮! | in_wechat_ad_page | dwell=25s
+2026-12-20 11:23:10,13,native_ad_return,achievements,returned_ok,ad #47
+2026-12-20 11:23:14,13,main_flow,board,ok,flow #20
+2026-12-20 11:23:32,13,native_ad_enter,achievements,entered,ad #48 | 年终狂欢，蒙牛一米八八儿童奶粉含初乳碱性蛋白，助力成长 | in_wechat_ad_page | dwell=28s
+2026-12-20 11:24:26,13,native_ad_return,achievements,returned_ok,ad #48
+2026-12-20 11:24:43,13,native_ad_enter,collection,entered,ad #49 | 人头马V.S.O.P「吉祥如邑」新年限... | in_wechat_ad_page | dwell=24s
+2026-12-20 11:25:27,13,native_ad_return,collection,returned_ok,ad #49
+2026-12-20 11:25:45,13,native_ad_enter,achievements,entered,ad #50 | 人头马V.S.O.P「吉祥如邑」新年限量版礼盒，百年经典 焕新迎 | in_wechat_ad_page | dwell=35s
+2026-12-20 11:26:46,13,native_ad_return,achievements,returned_ok,ad #50
+2026-12-20 11:26:46,13,round_end,system,done,"{""round"": 13, ""started_at"": ""2026-12-20 10:21:22"", ""ended_at"": ""2026-12-20 11:26:46"", ""ad_entries"": 46, ""revive_success"": 0, ""revive_early_blocked_ok"": 1, ""ad_failed_to_open"": 6, ""main_flows"": 20, ""native_ads_tested"": 50}"
+2026-12-20 11:26:46,13,round_rest,system,sleeping,resting 152s (2.5 min) before round 14
+2026-12-20 11:29:20,14,round_start,system,start,round 14/19
+2026-12-20 11:29:58,14,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 11:30:49,14,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 11:31:17,14,rewarded_early,level3,no_revive_ok,closed_early_stayed_on_failure_modal
+2026-12-20 11:31:30,14,main_flow,board,ok,flow #1
+2026-12-20 11:31:48,14,native_ad_enter,achievements,entered,ad #1 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=26s
+2026-12-20 11:32:39,14,native_ad_return,achievements,returned_ok,ad #1
+2026-12-20 11:32:57,14,native_ad_enter,achievements,entered,ad #2 | 身份证拍一下生成端正电子复印件，办事提交随时能用。 | in_wechat_ad_page | dwell=27s
+2026-12-20 11:33:49,14,native_ad_return,achievements,returned_ok,ad #2
+2026-12-20 11:33:54,14,main_flow,board,ok,flow #2
+2026-12-20 11:34:12,14,native_ad_enter,achievements,entered,ad #3 | 买对了！这里的眼霜/眼部精华雏菊... | in_wechat_ad_page | dwell=24s
+2026-12-20 11:35:02,14,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 11:35:19,14,native_ad_enter,achievements,entered,ad #4 | 家有金钻，发财不难！大叶金钻盆栽，四季常绿，吸除异味！ | in_wechat_ad_page | dwell=58s
+2026-12-20 11:37:11,14,native_ad_return,achievements,returned_ok,ad #4
+2026-12-20 11:37:28,14,native_ad_enter,achievements,entered,ad #5 | 北斗级导航，出行更方便 | in_wechat_ad_page | dwell=55s
+2026-12-20 11:38:49,14,native_ad_return,achievements,returned_ok,ad #5
+2026-12-20 11:38:54,14,main_flow,board,ok,flow #3
+2026-12-20 11:39:10,14,native_ad_enter,collection,entered,"ad #6 | 企业AI应用落地,选天翼云Token Pla... | in_wechat_ad_page | dwell=46s"
+2026-12-20 11:40:15,14,native_ad_return,collection,returned_ok,ad #6
+2026-12-20 11:40:33,14,native_ad_enter,achievements,entered,ad #7 | 好用告诉10个人，不好用告诉100人！[嘿哈] | in_wechat_ad_page | dwell=20s
+2026-12-20 11:41:32,14,native_ad_return,achievements,returned_ok,ad #7
+2026-12-20 11:41:37,14,main_flow,board,ok,flow #4
+2026-12-20 11:41:55,14,native_ad_enter,achievements,entered,ad #8 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=34s
+2026-12-20 11:42:55,14,native_ad_return,achievements,returned_ok,ad #8
+2026-12-20 11:43:13,14,native_ad_enter,achievements,entered,ad #9 | 人头马V.S.O.P「吉祥如邑」新年限量版... | in_wechat_ad_page | dwell=51s
+2026-12-20 11:44:30,14,native_ad_return,achievements,returned_ok,ad #9
+2026-12-20 11:44:48,14,native_ad_enter,achievements,entered,ad #10 | 有本事来鸿蒙版试一试[机智] | in_wechat_ad_page | dwell=60s
+2026-12-20 11:46:12,14,native_ad_return,achievements,returned_ok,ad #10
+2026-12-20 11:46:17,14,main_flow,board,ok,flow #5
+2026-12-20 11:46:35,14,native_ad_enter,achievements,entered,ad #11 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=26s
+2026-12-20 11:47:27,14,native_ad_return,achievements,returned_ok,ad #11
+2026-12-20 11:47:43,14,native_ad_enter,collection,entered,ad #12 | 五十岁后腿脚乏力，在家跟练这套中老年瑜伽课 | in_wechat_ad_page | dwell=59s
+2026-12-20 11:49:01,14,native_ad_return,collection,returned_ok,ad #12
+2026-12-20 11:49:05,14,main_flow,board,ok,flow #6
+2026-12-20 11:49:22,14,native_ad_enter,collection,entered,ad #13 | 2027羊年即将到来，看看这副三羊开泰挂画，玄关客厅挂哪都好 | in_wechat_ad_page | dwell=37s
+2026-12-20 11:50:17,14,native_ad_return,collection,returned_ok,ad #13
+2026-12-20 11:50:34,14,native_ad_enter,collection,entered,ad #14 | 太简单了！用一张照片生成好听的唱歌视频，一分钟学会！快试试 | in_wechat_ad_page | dwell=29s
+2026-12-20 11:51:21,14,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 11:51:38,14,native_ad_enter,collection,entered,ad #15 | 传统工艺铸就，古人的智慧 一般人不告诉他！给家中备上吧！ | in_wechat_ad_page | dwell=47s
+2026-12-20 11:52:43,14,native_ad_return,collection,returned_ok,ad #15
+2026-12-20 11:52:47,14,main_flow,board,ok,flow #7
+2026-12-20 11:53:05,14,native_ad_enter,achievements,entered,ad #16 | 休闲种地玩腻了？墙外猎犬逼近，... | in_wechat_ad_page | dwell=27s
+2026-12-20 11:53:57,14,native_ad_return,achievements,returned_ok,ad #16
+2026-12-20 11:54:13,14,native_ad_enter,collection,entered,ad #17 | 北斗地图已更新，精准导航 | in_wechat_ad_page | dwell=38s
+2026-12-20 11:55:10,14,native_ad_return,collection,returned_ok,ad #17
+2026-12-20 11:55:14,14,main_flow,board,ok,flow #8
+2026-12-20 11:55:32,14,native_ad_enter,achievements,entered,ad #18 | 三维山水实景地图，出游认路，回望故土风景 | in_wechat_ad_page | dwell=34s
+2026-12-20 11:56:31,14,native_ad_return,achievements,returned_ok,ad #18
+2026-12-20 11:56:48,14,native_ad_enter,achievements,entered,ad #19 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=37s
+2026-12-20 11:57:51,14,native_ad_return,achievements,returned_ok,ad #19
+2026-12-20 11:58:07,14,native_ad_enter,collection,entered,ad #20 | 调理肠道有妙招，万益蓝益生菌，开启科学健康饮食新体验！ | in_wechat_ad_page | dwell=52s
+2026-12-20 11:59:18,14,native_ad_return,collection,returned_ok,ad #20
+2026-12-20 11:59:22,14,main_flow,board,ok,flow #9
+2026-12-20 11:59:39,14,native_ad_enter,achievements,entered,ad #21 | 蒙牛儿童高钙奶粉，便携装冲饮补钙 | in_wechat_ad_page | dwell=34s
+2026-12-20 12:00:39,14,native_ad_return,achievements,returned_ok,ad #21
+2026-12-20 12:00:56,14,native_ad_enter,achievements,entered,ad #22 | 蒙牛儿童高钙奶粉，便携装冲饮补钙 | in_wechat_ad_page | dwell=34s
+2026-12-20 12:01:56,14,native_ad_return,achievements,returned_ok,ad #22
+2026-12-20 12:02:00,14,main_flow,board,ok,flow #10
+2026-12-20 12:02:16,14,native_ad_enter,collection,entered,ad #23 | 蒙牛儿童高钙奶粉，便携装冲给孩子喝 | in_wechat_ad_page | dwell=43s
+2026-12-20 12:03:18,14,native_ad_return,collection,returned_ok,ad #23
+2026-12-20 12:03:36,14,native_ad_enter,achievements,entered,ad #24 | 都市潮玩 就选领克 新车一键查询底价！ | in_wechat_ad_page | dwell=59s
+2026-12-20 12:05:01,14,native_ad_return,achievements,returned_ok,ad #24
+2026-12-20 12:05:18,14,native_ad_enter,collection,entered,ad #25 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=23s
+2026-12-20 12:06:00,14,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 12:06:04,14,main_flow,board,ok,flow #11
+2026-12-20 12:06:20,14,native_ad_enter,collection,entered,ad #26 | 意外获得读心术，渣男绿茶心机全被我... | in_wechat_ad_page | dwell=55s
+2026-12-20 12:08:09,14,native_ad_return,collection,returned_ok,ad #26
+2026-12-20 12:08:27,14,native_ad_enter,achievements,entered,ad #27 | 购物享低价，一分就包邮 | in_wechat_ad_page | dwell=20s
+2026-12-20 12:09:12,14,native_ad_return,achievements,returned_ok,ad #27
+2026-12-20 12:09:17,14,main_flow,board,ok,flow #12
+2026-12-20 12:09:34,14,native_ad_enter,achievements,entered,ad #28 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=55s
+2026-12-20 12:10:53,14,native_ad_return,achievements,returned_ok,ad #28
+2026-12-20 12:11:10,14,native_ad_enter,collection,entered,ad #29 | 看短剧不仅不花钱，还能领红包，轻松赚点零花钱 | in_wechat_ad_page | dwell=41s
+2026-12-20 12:12:10,14,native_ad_return,collection,returned_ok,ad #29
+2026-12-20 12:12:39,14,native_ad_enter,achievements,entered,ad #30 | 买对了！这里的眼霜/眼部精华雏菊的天... | in_wechat_ad_page | dwell=21s
+2026-12-20 12:13:20,14,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 12:13:25,14,main_flow,board,ok,flow #13
+2026-12-20 12:13:43,14,native_ad,achievements,ad_not_loaded,ad #31
+2026-12-20 12:14:12,14,native_ad,collection,ad_not_loaded,ad #32
+2026-12-20 12:14:22,14,main_flow,board,ok,flow #14
+2026-12-20 12:14:38,14,native_ad,collection,ad_not_loaded,ad #33
+2026-12-20 12:15:42,14,native_ad_enter,collection,entered,ad #34 | 睡前追剧不花钱，河马剧场爆款短剧看到过瘾！ | in_wechat_ad_page | dwell=58s
+2026-12-20 12:17:00,14,native_ad_return,collection,returned_ok,ad #34
+2026-12-20 12:17:17,14,native_ad_enter,collection,entered,ad #35 | 传统工艺铸就，古人的智慧 一般人不告诉他！给家中备上吧！ | in_wechat_ad_page | dwell=39s
+2026-12-20 12:18:15,14,native_ad_return,collection,returned_ok,ad #35
+2026-12-20 12:18:21,14,main_flow,board,ok,flow #15
+2026-12-20 12:18:37,14,native_ad_enter,collection,entered,ad #36 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=60s
+2026-12-20 12:19:56,14,native_ad_return,collection,returned_ok,ad #36
+2026-12-20 12:20:14,14,native_ad_enter,achievements,entered,ad #37 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=37s
+2026-12-20 12:21:16,14,native_ad_return,achievements,returned_ok,ad #37
+2026-12-20 12:21:20,14,main_flow,board,ok,flow #16
+2026-12-20 12:21:37,14,native_ad_enter,collection,entered,ad #38 | 家有金钻，发财不难！大叶金钻盆栽，四季常绿，吸除异味！ | in_wechat_ad_page | dwell=46s
+2026-12-20 12:22:42,14,native_ad_return,collection,returned_ok,ad #38
+2026-12-20 12:23:00,14,native_ad_enter,achievements,entered,ad #39 | 传统工艺铸就，古人的智慧 一般人不告诉他！给家中备上吧！ | in_wechat_ad_page | dwell=31s
+2026-12-20 12:24:19,14,native_ad_return,achievements,returned_ok,ad #39
+2026-12-20 12:24:35,14,native_ad_enter,collection,entered,ad #40 | 好价不常有！告别卡须疼痛感，小巧便携，库存实时掉，想要赶紧... | in_wechat_ad_page | dwell=35s
+2026-12-20 12:25:29,14,native_ad_return,collection,returned_ok,ad #40
+2026-12-20 12:25:34,14,main_flow,board,ok,flow #17
+2026-12-20 12:25:50,14,native_ad_enter,collection,entered,ad #41 | 我叫MT都多少年的IP了，还能出游... | in_wechat_ad_page | dwell=45s
+2026-12-20 12:26:54,14,native_ad_return,collection,returned_ok,ad #41
+2026-12-20 12:27:10,14,native_ad_enter,collection,entered,ad #42 | 有道词典笔A7S，新课标英语学习神器 | in_wechat_ad_page | dwell=35s
+2026-12-20 12:28:04,14,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 12:28:09,14,main_flow,board,ok,flow #18
+2026-12-20 12:28:25,14,native_ad_enter,collection,entered,ad #43 | 开局选大大姐呀！抽不到？那送你2... | in_wechat_ad_page | dwell=45s
+2026-12-20 12:29:29,14,native_ad_return,collection,returned_ok,ad #43
+2026-12-20 12:29:47,14,native_ad_enter,achievements,entered,ad #44 | 传统工艺铸就，古人的智慧 一般人不告诉他！给家中备上吧！ | in_wechat_ad_page | dwell=47s
+2026-12-20 12:31:19,14,native_ad_return,achievements,returned_ok,ad #44
+2026-12-20 12:31:35,14,native_ad_enter,collection,entered,ad #45 | 大大姐？大小姐！上线就送，还有2000抽！ | in_wechat_ad_page | dwell=49s
+2026-12-20 12:32:43,14,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 12:32:48,14,main_flow,board,ok,flow #19
+2026-12-20 12:33:05,14,native_ad_enter,collection,entered,ad #46 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=56s
+2026-12-20 12:34:20,14,native_ad_return,collection,returned_ok,ad #46
+2026-12-20 12:34:36,14,native_ad_enter,collection,entered,ad #47 | 休闲种地玩腻了？墙外猎犬逼近，... | in_wechat_ad_page | dwell=49s
+2026-12-20 12:35:44,14,native_ad_return,collection,returned_ok,ad #47
+2026-12-20 12:35:47,14,main_flow,board,ok,flow #20
+2026-12-20 12:36:03,14,native_ad_enter,collection,entered,ad #48 | 买对了！这里的手机Apple/苹果才这个价... | in_wechat_ad_page | dwell=37s
+2026-12-20 12:37:00,14,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 12:37:18,14,native_ad_enter,achievements,entered,ad #49 | 新人0.01元购，包邮! | in_wechat_ad_page | dwell=34s
+2026-12-20 12:38:18,14,native_ad_return,achievements,returned_ok,ad #49
+2026-12-20 12:38:35,14,native_ad_enter,collection,entered,ad #50 | 儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=43s
+2026-12-20 12:39:37,14,native_ad_return,collection,returned_ok,ad #50
+2026-12-20 12:39:37,14,round_end,system,done,"{""round"": 14, ""started_at"": ""2026-12-20 11:29:18"", ""ended_at"": ""2026-12-20 12:39:37"", ""ad_entries"": 49, ""revive_success"": 1, ""revive_early_blocked_ok"": 1, ""ad_failed_to_open"": 3, ""main_flows"": 20, ""native_ads_tested"": 50}"
+2026-12-20 12:39:37,14,round_rest,system,sleeping,resting 180s (3.0 min) before round 15
+2026-12-20 12:42:40,15,round_start,system,start,round 15/19
+2026-12-20 12:43:29,15,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 12:44:19,15,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 12:45:06,15,rewarded_early,level3,ad_failed_to_open,video_player_not_detected
+2026-12-20 12:45:20,15,main_flow,board,ok,flow #1
+2026-12-20 12:45:38,15,native_ad_enter,achievements,entered,ad #1 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=52s
+2026-12-20 12:46:42,15,native_ad_return,achievements,returned_ok,ad #1
+2026-12-20 12:47:00,15,native_ad,achievements,ad_not_loaded,ad #2
+2026-12-20 12:47:16,15,main_flow,board,ok,flow #2
+2026-12-20 12:47:34,15,native_ad,achievements,ad_not_loaded,ad #3
+2026-12-20 12:48:05,15,native_ad,achievements,ad_not_loaded,ad #4
+2026-12-20 12:48:27,15,native_ad,collection,ad_not_loaded,ad #5
+2026-12-20 12:48:35,15,main_flow,board,ok,flow #3
+2026-12-20 12:48:53,15,native_ad,collection,ad_not_loaded,ad #6
+2026-12-20 12:49:24,15,native_ad,achievements,ad_not_loaded,ad #7
+2026-12-20 12:49:24,15,self_heal,system,restart_wechat,6 consecutive ad_not_loaded
+2026-12-20 12:50:13,15,main_flow,board,ok,flow #4
+2026-12-20 12:50:31,15,native_ad_enter,achievements,entered,ad #8 | 想赚零花钱？河马剧场看短剧做任务就行 | in_wechat_ad_page | dwell=51s
+2026-12-20 12:51:48,15,native_ad_return,achievements,returned_ok,ad #8
+2026-12-20 12:52:05,15,native_ad_enter,collection,entered,ad #9 | 买对了！这里的冰箱海尔（Haier）... | in_wechat_ad_page | dwell=34s
+2026-12-20 12:52:59,15,native_ad_return,collection,returned_ok,ad #9
+2026-12-20 12:53:15,15,native_ad_enter,collection,entered,ad #10 | 最近的爆火剧！真是太上头了！来河马剧场免费看！ | in_wechat_ad_page | dwell=47s
+2026-12-20 12:54:21,15,native_ad_return,collection,returned_ok,ad #10
+2026-12-20 12:54:26,15,main_flow,board,ok,flow #5
+2026-12-20 12:54:44,15,native_ad_enter,achievements,entered,ad #11 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=39s
