@@ -1893,3 +1893,241 @@
 2026-12-20 12:54:21,15,native_ad_return,collection,returned_ok,ad #10
 2026-12-20 12:54:26,15,main_flow,board,ok,flow #5
 2026-12-20 12:54:44,15,native_ad_enter,achievements,entered,ad #11 | 鲨鱼博士儿童学习椅，可升降调节坐姿 | in_wechat_ad_page | dwell=39s
+2026-12-20 18:29:52,15,round_start,system,start,round 15/16
+2026-12-20 18:31:17,15,rewarded_setup,level3,failed,could_not_trigger_failure
+2026-12-20 18:31:29,15,main_flow,board,ok,flow #1
+2026-12-20 18:31:48,15,native_ad_enter,collection,entered,ad #1 | 看短剧不仅不花钱，还能领红包，轻松赚点零花钱 | in_wechat_ad_page | dwell=43s
+2026-12-20 18:33:18,15,native_ad_return,collection,returned_ok,ad #1
+2026-12-20 18:33:36,15,native_ad_enter,collection,entered,ad #2 | 【太划算了】忍不住下了好几单[抓狂] 比... | in_wechat_ad_page | dwell=32s
+2026-12-20 18:34:35,15,native_ad_return,collection,returned_ok,ad #2
+2026-12-20 18:34:39,15,main_flow,board,ok,flow #2
+2026-12-20 18:34:57,15,native_ad_enter,collection,entered,ad #3 | 追剧不花钱还能有收益，河马剧场，看短剧领红包轻松攒小钱 | in_wechat_ad_page | dwell=21s
+2026-12-20 18:35:42,15,native_ad_return,collection,returned_ok,ad #3
+2026-12-20 18:36:01,15,native_ad_enter,collection,entered,ad #4 | 人头马V.S.O.P「吉祥如邑」新年限量版礼盒，百年经典 焕新迎 | in_wechat_ad_page | dwell=20s
+2026-12-20 18:36:47,15,native_ad_return,collection,returned_ok,ad #4
+2026-12-20 18:37:07,15,native_ad_enter,achievements,entered,ad #5 | 新年想添吉祥寓意，这款织锦年历织入三羊开泰与四季星宿 | in_wechat_ad_page | dwell=43s
+2026-12-20 18:38:22,15,native_ad_return,achievements,returned_ok,ad #5
+2026-12-20 18:38:27,15,main_flow,board,ok,flow #3
+2026-12-20 18:38:46,15,native_ad_enter,achievements,entered,ad #6 | 自从用了这个，我的唱歌视频被朋友疯狂追问 | in_wechat_ad_page | dwell=25s
+2026-12-20 18:40:00,15,native_ad_return,achievements,returned_ok,ad #6
+2026-12-20 18:40:18,15,native_ad_enter,collection,entered,ad #7 | 高端集装箱配套建筑定制，原创设计1:1还原落地，20-50天快速 | in_wechat_ad_page | dwell=53s
+2026-12-20 18:41:36,15,native_ad_return,collection,returned_ok,ad #7
+2026-12-20 18:41:41,15,main_flow,board,ok,flow #4
+2026-12-20 18:41:58,15,native_ad_enter,collection,entered,ad #8 | 英氏礼盒装玩具多样，锻炼抓握，促进宝宝视听觉触觉全面成长 | in_wechat_ad_page | dwell=58s
+2026-12-20 18:43:21,15,native_ad_return,collection,returned_ok,ad #8
+2026-12-20 18:43:48,15,native_ad_enter,collection,entered,ad #9 | 蒙牛儿童高钙奶粉，便携装冲饮补钙 | in_wechat_ad_page | dwell=26s
+2026-12-20 18:44:41,15,native_ad_return,collection,returned_ok,ad #9
+2026-12-20 18:44:59,15,native_ad_enter,collection,entered,ad #10 | 【太划算了】忍不住下了好几单[抓狂] 比... | in_wechat_ad_page | dwell=36s
+2026-12-20 18:46:00,15,native_ad_return,collection,returned_ok,ad #10
+2026-12-20 18:46:05,15,main_flow,board,ok,flow #5
+2026-12-20 18:46:22,15,native_ad_enter,collection,entered,ad #11 | 验证手机号，确认激活 | in_wechat_ad_page | dwell=58s
+2026-12-20 18:47:45,15,native_ad_return,collection,returned_ok,ad #11
+2026-12-20 18:48:04,15,native_ad_enter,achievements,entered,ad #12 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=31s
+2026-12-20 18:49:08,15,native_ad_return,achievements,returned_ok,ad #12
+2026-12-20 18:49:14,15,main_flow,board,ok,flow #6
+2026-12-20 18:49:31,15,native_ad_enter,collection,entered,ad #13 | 真不是我菜，你来你也过不了这一关 | in_wechat_ad_page | dwell=45s
+2026-12-20 18:50:42,15,native_ad_return,collection,returned_ok,ad #13
+2026-12-20 18:50:59,15,native_ad_enter,collection,entered,ad #14 | 打开小游戏 | in_wechat_ad_page | dwell=36s
+2026-12-20 18:52:00,15,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 18:52:18,15,native_ad_enter,achievements,entered,ad #15 | 这次被我玩到真的数字门了！ | in_wechat_ad_page | dwell=35s
+2026-12-20 18:53:00,15,native_ad_return,achievements,returned_ok,ad #15
+2026-12-20 18:53:05,15,main_flow,board,ok,flow #7
+2026-12-20 18:53:23,15,native_ad,achievements,ad_not_loaded,ad #16
+2026-12-20 18:53:47,15,native_ad,achievements,ad_not_loaded,ad #17
+2026-12-20 18:53:58,15,main_flow,board,ok,flow #8
+2026-12-20 18:54:16,15,native_ad,achievements,ad_not_loaded,ad #18
+2026-12-20 18:54:40,15,native_ad,collection,ad_not_loaded,ad #19
+2026-12-20 18:55:04,15,native_ad,collection,ad_not_loaded,ad #20
+2026-12-20 18:55:16,15,main_flow,board,ok,flow #9
+2026-12-20 18:55:34,15,native_ad,achievements,ad_not_loaded,ad #21
+2026-12-20 18:55:34,15,self_heal,system,restart_wechat,6 consecutive ad_not_loaded
+2026-12-20 18:56:46,15,native_ad_enter,achievements,entered,ad #22 | 追剧不花钱还能有收益，河马剧场，看短剧领红包轻松攒小钱 | in_wechat_ad_page | dwell=28s
+2026-12-20 18:57:45,15,native_ad_return,achievements,returned_ok,ad #22
+2026-12-20 18:57:50,15,main_flow,board,ok,flow #10
+2026-12-20 18:58:07,15,native_ad_enter,collection,entered,ad #23 | 金币规则说清楚，赚得明明白白。 | in_wechat_ad_page | dwell=42s
+2026-12-20 18:59:12,15,native_ad_return,collection,returned_ok,ad #23
+2026-12-20 18:59:32,15,native_ad_enter,achievements,entered,ad #24 | 想赚零花钱？河马剧场看短剧做任... | in_wechat_ad_page | dwell=57s
+2026-12-20 19:01:02,15,native_ad_return,achievements,returned_ok,ad #24
+2026-12-20 19:01:20,15,native_ad_enter,collection,entered,ad #25 | 最近的爆火剧！真是太上头了！来河马剧场免费看！ | in_wechat_ad_page | dwell=22s
+2026-12-20 19:02:06,15,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 19:02:11,15,main_flow,board,ok,flow #11
+2026-12-20 19:02:38,15,native_ad_enter,achievements,entered,ad #26 | 看短剧不仅不花钱，还能领红包，轻松赚点零花钱 | in_wechat_ad_page | dwell=57s
+2026-12-20 19:04:08,15,native_ad_return,achievements,returned_ok,ad #26
+2026-12-20 19:04:26,15,native_ad_enter,achievements,entered,ad #27 | 牌型逆天，开局不用等 | in_wechat_ad_page | dwell=29s
+2026-12-20 19:05:29,15,native_ad_return,achievements,returned_ok,ad #27
+2026-12-20 19:05:33,15,main_flow,board,ok,flow #12
+2026-12-20 19:05:52,15,native_ad_enter,achievements,entered,ad #28 | 玩这个真给红包，快去！ | in_wechat_ad_page | dwell=35s
+2026-12-20 19:07:01,15,native_ad_return,achievements,returned_ok,ad #28
+2026-12-20 19:07:21,15,native_ad_enter,achievements,entered,ad #29 | 担心八段锦动作难记，这套零基础课每天跟练十五分钟 | in_wechat_ad_page | dwell=43s
+2026-12-20 19:08:38,15,native_ad_return,achievements,returned_ok,ad #29
+2026-12-20 19:08:58,15,native_ad_enter,achievements,entered,ad #30 | 这么难找到底是谁在过关啊？ | in_wechat_ad_page | dwell=57s
+2026-12-20 19:10:28,15,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 19:10:33,15,main_flow,board,ok,flow #13
+2026-12-20 19:10:52,15,native_ad_enter,collection,entered,ad #31 | 超级炸弹斗地主，超多炸弹超好玩[... | in_wechat_ad_page | dwell=56s
+2026-12-20 19:12:13,15,native_ad_return,collection,returned_ok,ad #31
+2026-12-20 19:12:33,15,native_ad_enter,achievements,entered,ad #32 | 红中血战三家，黑洞一把清空三家... | in_wechat_ad_page | dwell=33s
+2026-12-20 19:14:48,15,native_ad_return,achievements,return_warn,ad #32
+2026-12-20 19:16:25,15,main_flow,board,warn,could_not_confirm_board
+2026-12-20 19:18:04,15,native_ad,collection,page_open_failed,ad #33
+2026-12-20 19:19:54,15,native_ad,collection,page_open_failed,ad #34
+2026-12-20 19:21:32,15,native_ad,collection,page_open_failed,ad #35
+2026-12-20 19:21:32,15,self_heal,system,restart_wechat,3 consecutive page_open_failed
+2026-12-20 19:22:28,15,main_flow,board,ok,flow #15
+2026-12-20 19:22:47,15,native_ad_enter,achievements,entered,ad #36 | 轻松打发时间，河马剧场免费短剧，看剧领红包赚零花钱 | in_wechat_ad_page | dwell=54s
+2026-12-20 19:24:12,15,native_ad_return,achievements,returned_ok,ad #36
+2026-12-20 19:24:30,15,native_ad_enter,collection,entered,ad #37 | 连续碳纤维3D打印，900MPa高强度... | in_wechat_ad_page | dwell=58s
+2026-12-20 19:25:52,15,native_ad_return,collection,returned_ok,ad #37
+2026-12-20 19:25:57,15,main_flow,board,ok,flow #16
+2026-12-20 19:26:14,15,native_ad,collection,ad_not_loaded,ad #38
+2026-12-20 19:26:46,15,native_ad_enter,collection,entered,ad #39 | 一觉醒来在古代，全城等我救命！ | in_wechat_ad_page | dwell=35s
+2026-12-20 19:27:47,15,native_ad_return,collection,returned_ok,ad #39
+2026-12-20 19:28:05,15,native_ad_enter,achievements,entered,ad #40 | 漂流、建造、求生，开启疯狂水世界！ | in_wechat_ad_page | dwell=45s
+2026-12-20 19:29:23,15,native_ad_return,achievements,returned_ok,ad #40
+2026-12-20 19:29:28,15,main_flow,board,ok,flow #17
+2026-12-20 19:29:46,15,native_ad_enter,collection,entered,ad #41 | 湿气重的可以试试它，多味祛湿中药成分，清热祛湿，益气生津 | in_wechat_ad_page | dwell=45s
+2026-12-20 19:30:56,15,native_ad_return,collection,returned_ok,ad #41
+2026-12-20 19:31:13,15,native_ad_enter,collection,entered,ad #42 | 不是吧？这都玩不过？ | in_wechat_ad_page | dwell=29s
+2026-12-20 19:32:03,15,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 19:32:06,15,main_flow,board,ok,flow #18
+2026-12-20 19:32:40,15,native_ad_enter,collection,entered,ad #43 | 一样样老物件一段段回忆，拼凑我们逝去的童年 | in_wechat_ad_page | dwell=31s
+2026-12-20 19:33:30,15,native_ad_return,collection,returned_ok,ad #43
+2026-12-20 19:33:47,15,native_ad_enter,collection,entered,ad #44 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=59s
+2026-12-20 19:35:05,15,native_ad_return,collection,returned_ok,ad #44
+2026-12-20 19:35:22,15,native_ad_enter,collection,entered,ad #45 | 免费看短剧，看得越多，赚得越多，你也来试试能赚多少吧 | in_wechat_ad_page | dwell=56s
+2026-12-20 19:36:38,15,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 19:36:46,15,main_flow,board,ok,flow #19
+2026-12-20 19:37:04,15,native_ad_enter,achievements,entered,ad #46 | 世界最大的学术图书馆之一大英图... | in_wechat_ad_page | dwell=46s
+2026-12-20 19:38:17,15,native_ad_return,achievements,returned_ok,ad #46
+2026-12-20 19:38:33,15,native_ad_enter,achievements,entered,ad #47 | 我居然在游戏里开了一家服装店？人太... | in_wechat_ad_page | dwell=46s
+2026-12-20 19:39:47,15,native_ad_return,achievements,returned_ok,ad #47
+2026-12-20 19:39:51,15,main_flow,board,ok,flow #20
+2026-12-20 19:40:13,15,native_ad_enter,collection,entered,ad #48 | 经常疲惫乏力？试试这杯人参袋泡茶 | in_wechat_ad_page | dwell=47s
+2026-12-20 19:41:54,15,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 19:42:24,15,native_ad_enter,achievements,entered,ad #49 | 英氏礼盒装玩具多样，锻炼抓握，促进宝宝视听觉触觉全面成长 | in_wechat_ad_page | dwell=53s
+2026-12-20 19:43:55,15,native_ad_return,achievements,returned_ok,ad #49
+2026-12-20 19:44:14,15,native_ad_enter,achievements,entered,ad #50 | 最近搞活动，汤锅都降价了！[哇] | in_wechat_ad_page | dwell=41s
+2026-12-20 19:45:32,15,native_ad_return,achievements,returned_ok,ad #50
+2026-12-20 19:45:32,15,round_end,system,done,"{""round"": 15, ""started_at"": ""2026-12-20 18:29:47"", ""ended_at"": ""2026-12-20 19:45:32"", ""ad_entries"": 40, ""revive_success"": 0, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 10, ""main_flows"": 19, ""native_ads_tested"": 50}"
+2026-12-20 19:45:32,15,round_rest,system,sleeping,resting 175s (2.9 min) before round 16
+2026-12-20 19:48:30,16,round_start,system,start,round 16/16
+2026-12-20 19:49:17,16,free_revive,level3,used,1st_failure_free_revive_consumed
+2026-12-20 19:50:08,16,rewarded_full,level3,revive_success,watched_30s_and_revived
+2026-12-20 19:51:28,16,rewarded_early,level3,ad_failed_to_open,video_player_not_detected
+2026-12-20 19:51:46,16,main_flow,board,ok,flow #1
+2026-12-20 19:52:05,16,native_ad_enter,achievements,entered,ad #1 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=50s
+2026-12-20 19:53:34,16,native_ad_return,achievements,returned_ok,ad #1
+2026-12-20 19:53:52,16,native_ad_enter,collection,entered,ad #2 | 好牌开局不用等，登录海量豪礼，快来挑战吧~ | in_wechat_ad_page | dwell=43s
+2026-12-20 19:55:03,16,native_ad_return,collection,returned_ok,ad #2
+2026-12-20 19:55:07,16,main_flow,board,ok,flow #2
+2026-12-20 19:55:26,16,native_ad_enter,achievements,entered,ad #3 | 【特卖通知】活动开启[抓狂]选来选去... | in_wechat_ad_page | dwell=35s
+2026-12-20 19:56:38,16,native_ad_return,achievements,returned_ok,ad #3
+2026-12-20 19:57:00,16,native_ad_enter,achievements,entered,ad #4 | 一起玩麻将消除吗？ | in_wechat_ad_page | dwell=48s
+2026-12-20 19:58:27,16,native_ad_return,achievements,returned_ok,ad #4
+2026-12-20 19:58:46,16,native_ad_enter,achievements,entered,ad #5 | 羽毛球馆灯光要怎么选？ | in_wechat_ad_page | dwell=21s
+2026-12-20 19:59:58,16,native_ad_return,achievements,returned_ok,ad #5
+2026-12-20 20:00:03,16,main_flow,board,ok,flow #3
+2026-12-20 20:00:23,16,native_ad_enter,achievements,entered,ad #6 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=45s
+2026-12-20 20:02:12,16,native_ad_return,achievements,returned_ok,ad #6
+2026-12-20 20:02:29,16,native_ad_enter,collection,entered,ad #7 | 全新3D多场景互动，百位都市女郎任你挑选，已接入最新AI引擎.. | in_wechat_ad_page | dwell=33s
+2026-12-20 20:03:40,16,native_ad_return,collection,returned_ok,ad #7
+2026-12-20 20:03:48,16,main_flow,board,ok,flow #4
+2026-12-20 20:04:08,16,native_ad_enter,achievements,entered,ad #8 | 千万别错过，每一集都有反转，越看越上头！ | in_wechat_ad_page | dwell=43s
+2026-12-20 20:06:53,16,native_ad_return,achievements,return_warn,ad #8
+2026-12-20 20:08:48,16,native_ad,achievements,page_open_failed,ad #9
+2026-12-20 20:10:43,16,native_ad,achievements,page_open_failed,ad #10
+2026-12-20 20:12:38,16,main_flow,board,warn,could_not_confirm_board
+2026-12-20 20:14:34,16,native_ad,collection,page_open_failed,ad #11
+2026-12-20 20:14:34,16,self_heal,system,restart_wechat,3 consecutive page_open_failed
+2026-12-20 20:16:15,16,native_ad_enter,achievements,entered,ad #12 | 地道四川麻将上线，《泰顺麻将》邀... | in_wechat_ad_page | dwell=24s
+2026-12-20 20:17:41,16,native_ad_return,achievements,returned_ok,ad #12
+2026-12-20 20:17:46,16,main_flow,board,ok,flow #6
+2026-12-20 20:18:06,16,native_ad_enter,achievements,entered,ad #13 | 千万别错过，每一集都有反转，越看越上头！ | in_wechat_ad_page | dwell=25s
+2026-12-20 20:19:40,16,native_ad_return,achievements,returned_ok,ad #13
+2026-12-20 20:19:58,16,native_ad_enter,collection,entered,ad #14 | 别点了，这一关你肯定过不去 | in_wechat_ad_page | dwell=56s
+2026-12-20 20:21:18,16,native_ad_return,collection,returned_ok,ad #14
+2026-12-20 20:21:34,16,native_ad_enter,collection,entered,ad #15 | 下载河马剧场，看短剧领红包积少成多 | in_wechat_ad_page | dwell=50s
+2026-12-20 20:22:46,16,native_ad_return,collection,returned_ok,ad #15
+2026-12-20 20:22:54,16,main_flow,board,ok,flow #7
+2026-12-20 20:23:18,16,native_ad_enter,achievements,entered,ad #16 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=40s
+2026-12-20 20:24:27,16,native_ad_return,achievements,returned_ok,ad #16
+2026-12-20 20:24:44,16,native_ad_enter,collection,entered,ad #17 | 轻松消除，快乐解压！ | in_wechat_ad_page | dwell=39s
+2026-12-20 20:25:44,16,native_ad_return,collection,returned_ok,ad #17
+2026-12-20 20:25:48,16,main_flow,board,ok,flow #8
+2026-12-20 20:26:06,16,native_ad_enter,achievements,entered,ad #18 | 实景模拟打猎，考验你的耐心！ | in_wechat_ad_page | dwell=46s
+2026-12-20 20:27:53,16,native_ad_return,achievements,returned_ok,ad #18
+2026-12-20 20:28:10,16,native_ad_enter,collection,entered,ad #19 | 最近搞活动，汤锅都降价了！[哇] | in_wechat_ad_page | dwell=27s
+2026-12-20 20:28:59,16,native_ad_return,collection,returned_ok,ad #19
+2026-12-20 20:29:17,16,native_ad_enter,achievements,entered,ad #20 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=57s
+2026-12-20 20:30:43,16,native_ad_return,achievements,returned_ok,ad #20
+2026-12-20 20:30:48,16,main_flow,board,ok,flow #9
+2026-12-20 20:31:06,16,native_ad_enter,achievements,entered,ad #21 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=27s
+2026-12-20 20:32:02,16,native_ad_return,achievements,returned_ok,ad #21
+2026-12-20 20:32:19,16,native_ad_enter,collection,entered,ad #22 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=59s
+2026-12-20 20:33:40,16,native_ad_return,collection,returned_ok,ad #22
+2026-12-20 20:33:44,16,main_flow,board,ok,flow #10
+2026-12-20 20:34:02,16,native_ad_enter,achievements,entered,ad #23 | 轻松打发时间，河马剧场免费短剧，看剧领红包赚零花钱 | in_wechat_ad_page | dwell=44s
+2026-12-20 20:35:14,16,native_ad_return,achievements,returned_ok,ad #23
+2026-12-20 20:35:33,16,native_ad_enter,achievements,entered,ad #24 | 我男朋友已经过了66关，谁能超过他? | in_wechat_ad_page | dwell=45s
+2026-12-20 20:36:47,16,native_ad_return,achievements,returned_ok,ad #24
+2026-12-20 20:37:03,16,native_ad_enter,collection,entered,ad #25 | 闺蜜上厕所都在玩的游戏，没想到这么好玩... | in_wechat_ad_page | dwell=32s
+2026-12-20 20:37:57,16,native_ad_return,collection,returned_ok,ad #25
+2026-12-20 20:38:01,16,main_flow,board,ok,flow #11
+2026-12-20 20:38:19,16,native_ad_enter,achievements,entered,ad #26 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=33s
+2026-12-20 20:39:20,16,native_ad_return,achievements,returned_ok,ad #26
+2026-12-20 20:39:36,16,native_ad_enter,collection,entered,ad #27 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=42s
+2026-12-20 20:40:39,16,native_ad_return,collection,returned_ok,ad #27
+2026-12-20 20:40:43,16,main_flow,board,ok,flow #12
+2026-12-20 20:41:00,16,native_ad_enter,collection,entered,ad #28 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=40s
+2026-12-20 20:42:02,16,native_ad_return,collection,returned_ok,ad #28
+2026-12-20 20:42:20,16,native_ad_enter,achievements,entered,ad #29 | 肩颈僵硬睡眠差，这套经络瑜伽拆成大白话，零基础居家就能练 | in_wechat_ad_page | dwell=58s
+2026-12-20 20:43:48,16,native_ad_return,achievements,returned_ok,ad #29
+2026-12-20 20:44:06,16,native_ad_enter,achievements,entered,ad #30 | 现在点开像开盲盒，价格好到让人愣住[... | in_wechat_ad_page | dwell=24s
+2026-12-20 20:44:59,16,native_ad_return,achievements,returned_ok,ad #30
+2026-12-20 20:45:03,16,main_flow,board,ok,flow #13
+2026-12-20 20:45:21,16,native_ad_enter,achievements,entered,ad #31 | 红包天天有！河马剧场看剧，越刷越有钱！ | in_wechat_ad_page | dwell=42s
+2026-12-20 20:46:30,16,native_ad_return,achievements,returned_ok,ad #31
+2026-12-20 20:46:49,16,native_ad_enter,achievements,entered,ad #32 | 刀圈最近很火的一把户外刀，黄铜铆钉 + 实木柄，传统工艺打造 | in_wechat_ad_page | dwell=52s
+2026-12-20 20:47:55,16,native_ad_return,achievements,returned_ok,ad #32
+2026-12-20 20:48:00,16,main_flow,board,ok,flow #14
+2026-12-20 20:48:17,16,native_ad,collection,ad_not_loaded,ad #33
+2026-12-20 20:48:56,16,native_ad,collection,ad_not_loaded,ad #34
+2026-12-20 20:49:42,16,native_ad_enter,collection,entered,ad #35 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=44s
+2026-12-20 20:50:48,16,native_ad_return,collection,returned_ok,ad #35
+2026-12-20 20:50:52,16,main_flow,board,ok,flow #15
+2026-12-20 20:51:10,16,native_ad_enter,achievements,entered,ad #36 | 现在点开像开盲盒，价格好到让人... | in_wechat_ad_page | dwell=60s
+2026-12-20 20:52:40,16,native_ad_return,achievements,returned_ok,ad #36
+2026-12-20 20:52:56,16,native_ad_enter,collection,entered,ad #37 | 太乙游龙拳节奏舒缓，中老年人常练可使身体硬朗、气色更佳 | in_wechat_ad_page | dwell=22s
+2026-12-20 20:53:39,16,native_ad_return,collection,returned_ok,ad #37
+2026-12-20 20:53:42,16,main_flow,board,ok,flow #16
+2026-12-20 20:54:01,16,native_ad_enter,achievements,entered,ad #38 | 最近搞活动，炒锅都降价了！[哇] | in_wechat_ad_page | dwell=34s
+2026-12-20 20:55:04,16,native_ad_return,achievements,returned_ok,ad #38
+2026-12-20 20:55:21,16,native_ad_enter,collection,entered,ad #39 | 【促销通知】特卖专场[色]今天这活动是真... | in_wechat_ad_page | dwell=48s
+2026-12-20 20:56:31,16,native_ad_return,collection,returned_ok,ad #39
+2026-12-20 20:56:49,16,native_ad_enter,achievements,entered,ad #40 | 这价格？不抢一个说不过去了 | in_wechat_ad_page | dwell=33s
+2026-12-20 20:58:01,16,native_ad_return,achievements,returned_ok,ad #40
+2026-12-20 20:58:05,16,main_flow,board,ok,flow #17
+2026-12-20 20:58:23,16,native_ad_enter,achievements,entered,ad #41 | 现在点开像开盲盒，价格好到让人愣住[... | in_wechat_ad_page | dwell=33s
+2026-12-20 20:59:26,16,native_ad_return,achievements,returned_ok,ad #41
+2026-12-20 20:59:44,16,native_ad_enter,collection,entered,ad #42 | 化身菜地守护者，种植升级，趣味割草！ | in_wechat_ad_page | dwell=50s
+2026-12-20 21:00:52,16,native_ad_return,collection,returned_ok,ad #42
+2026-12-20 21:00:57,16,main_flow,board,ok,flow #18
+2026-12-20 21:01:14,16,native_ad_enter,collection,entered,ad #43 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=23s
+2026-12-20 21:02:00,16,native_ad_return,collection,returned_ok,ad #43
+2026-12-20 21:02:19,16,native_ad_enter,achievements,entered,"ad #44 | 到底是谁走漏了风声？
+今天这价格怕是要卖... | in_wechat_ad_page | dwell=38s"
+2026-12-20 21:03:26,16,native_ad_return,achievements,returned_ok,ad #44
+2026-12-20 21:03:43,16,native_ad_enter,collection,entered,ad #45 | 英氏礼盒装玩具多样，锻炼抓握，促进宝宝视听觉触觉全面成长 | in_wechat_ad_page | dwell=27s
+2026-12-20 21:04:35,16,native_ad_return,collection,returned_ok,ad #45
+2026-12-20 21:04:38,16,main_flow,board,ok,flow #19
+2026-12-20 21:04:55,16,native_ad_enter,collection,entered,ad #46 | 谁懂啊💘现在入手好物，诚意直接拉满！ | in_wechat_ad_page | dwell=54s
+2026-12-20 21:06:14,16,native_ad_return,collection,returned_ok,ad #46
+2026-12-20 21:06:33,16,native_ad_enter,achievements,entered,ad #47 | 我也不想炫耀啊，可是我买的价格太美了[捂... | in_wechat_ad_page | dwell=36s
+2026-12-20 21:07:42,16,native_ad_return,achievements,returned_ok,ad #47
+2026-12-20 21:07:46,16,main_flow,board,ok,flow #20
+2026-12-20 21:08:03,16,native_ad_enter,collection,entered,ad #48 | 我也不想炫耀啊，可是我买的价格太美了[捂... | in_wechat_ad_page | dwell=60s
+2026-12-20 21:09:29,16,native_ad_return,collection,returned_ok,ad #48
+2026-12-20 21:09:48,16,native_ad_enter,achievements,entered,ad #49 | 现在点开像开盲盒，价格好到让人... | in_wechat_ad_page | dwell=29s
+2026-12-20 21:10:51,16,native_ad_return,achievements,returned_ok,ad #49
+2026-12-20 21:11:09,16,native_ad_enter,collection,entered,ad #50 | 这才叫秒杀！价格美到失语[红包] | in_wechat_ad_page | dwell=29s
+2026-12-20 21:12:05,16,native_ad_return,collection,returned_ok,ad #50
+2026-12-20 21:12:05,16,round_end,system,done,"{""round"": 16, ""started_at"": ""2026-12-20 19:48:27"", ""ended_at"": ""2026-12-20 21:12:05"", ""ad_entries"": 46, ""revive_success"": 1, ""revive_early_blocked_ok"": 0, ""ad_failed_to_open"": 6, ""main_flows"": 19, ""native_ads_tested"": 50}"
